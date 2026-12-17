@@ -1,0 +1,5 @@
+engineStrict: true
+preferOffline: true
+allowBuilds:
+    "@parcel/watcher": true
+    esbuild: true
