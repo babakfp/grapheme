@@ -206,6 +206,9 @@ importers:
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
+      '@unicode/unicode-18.0.0':
+        specifier: ^2.1.1
+        version: 2.1.1
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -634,6 +637,10 @@ packages:
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
+
+  '@unicode/unicode-18.0.0@2.1.1':
+    resolution: {integrity: sha512-ZRlZWWjoEFxAQ96kUjXpT3l3e8vqREi94V+Pfu/vAfSHERgJFEwvci2P/b5LH4b2ytRAWWo97CIYE4LoriFVoA==}
+    engines: {node: '>=12'}
 
   acorn@8.19.2:
     resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
@@ -1330,6 +1337,8 @@ snapshots:
   '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
+
+  '@unicode/unicode-18.0.0@2.1.1': {}
 
   acorn@8.19.2: {}
 
