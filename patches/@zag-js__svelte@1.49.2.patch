@@ -1,0 +1,21 @@
+diff --git a/dist/machine.svelte.js b/dist/machine.svelte.js
+index 1ff0ec9d67e7ccb074977fd363782dbdcb52ad7e..7c893c820a0d76957102cf78f92c04595f98029f 100644
+--- a/dist/machine.svelte.js
++++ b/dist/machine.svelte.js
+@@ -1,6 +1,6 @@
+ import { createScope, findTransition, getExitEnterStates, hasTag, INIT_STATE, MachineStatus, matchesState, resolveStateValue, } from "@zag-js/core";
+ import { callAll, compact, ensure, isFunction, isString, toArray, warn } from "@zag-js/utils";
+-import { flushSync, onDestroy, onMount } from "svelte";
++import { onDestroy, onMount, tick } from "svelte";
+ import { bindable } from "./bindable.svelte";
+ import { useRefs } from "./refs.svelte";
+ import { track } from "./track.svelte";
+@@ -275,7 +275,5 @@ function useProp(value) {
+     };
+ }
+ function flush(fn) {
+-    flushSync(() => {
+-        queueMicrotask(() => fn());
+-    });
++    void tick().then(fn);
+ }

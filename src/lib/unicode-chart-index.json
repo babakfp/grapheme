@@ -1,0 +1,3614 @@
+{
+    "source": "https://unicode.org/Public/18.0.0/charts/",
+    "scripts": [
+        {
+            "id": "scripts-01-european-scripts",
+            "name": "European Scripts",
+            "entries": [
+                {
+                    "id": "scripts-01-european-scripts-001-armenian",
+                    "name": "Armenian",
+                    "className": "mb",
+                    "href": "PDF/U0530.pdf",
+                    "title": "0530-058F",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-002-armenian-ligatures",
+                            "name": "Armenian Ligatures",
+                            "className": "pb",
+                            "href": "PDF/UFB00.pdf",
+                            "title": "FB13-FB17",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-003-caucasian-albanian",
+                    "name": "Caucasian Albanian",
+                    "className": "mb",
+                    "href": "PDF/U10530.pdf",
+                    "title": "10530-1056F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-004-cypriot-syllabary",
+                    "name": "Cypriot Syllabary",
+                    "className": "mb",
+                    "href": "PDF/U10800.pdf",
+                    "title": "10800-1083F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-005-cypro-minoan",
+                    "name": "Cypro-Minoan",
+                    "className": "mb",
+                    "href": "PDF/U12F90.pdf",
+                    "title": "12F90–12FFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-006-cyrillic",
+                    "name": "Cyrillic",
+                    "className": "mb",
+                    "href": "PDF/U0400.pdf",
+                    "title": "0400-04FF",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-007-cyrillic-supplement",
+                            "name": "Cyrillic Supplement",
+                            "className": "sb",
+                            "href": "PDF/U0500.pdf",
+                            "title": "0500-052F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-008-cyrillic-extended-a",
+                            "name": "Cyrillic Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U2DE0.pdf",
+                            "title": "2DE0-2DFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-009-cyrillic-extended-b",
+                            "name": "Cyrillic Extended-B",
+                            "className": "sb",
+                            "href": "PDF/UA640.pdf",
+                            "title": "A640-A69F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-010-cyrillic-extended-c",
+                            "name": "Cyrillic Extended-C",
+                            "className": "sb",
+                            "href": "PDF/U1C80.pdf",
+                            "title": "1C80-1C8F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-011-cyrillic-extended-d",
+                            "name": "Cyrillic Extended-D",
+                            "className": "sb",
+                            "href": "PDF/U1E030.pdf",
+                            "title": "1E030–1E08F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-012-elbasan",
+                    "name": "Elbasan",
+                    "className": "mb",
+                    "href": "PDF/U10500.pdf",
+                    "title": "10500-1052F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-013-georgian",
+                    "name": "Georgian",
+                    "className": "mb",
+                    "href": "PDF/U10A0.pdf",
+                    "title": "10A0-10FF",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-014-georgian-extended",
+                            "name": "Georgian Extended",
+                            "className": "sb",
+                            "href": "PDF/U1C90.pdf",
+                            "title": "1C90-1CBF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-015-georgian-supplement",
+                            "name": "Georgian Supplement",
+                            "className": "sb",
+                            "href": "PDF/U2D00.pdf",
+                            "title": "2D00-2D2F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-016-glagolitic",
+                    "name": "Glagolitic",
+                    "className": "mb",
+                    "href": "PDF/U2C00.pdf",
+                    "title": "2C00-2C5F",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-017-glagolitic-supplement",
+                            "name": "Glagolitic Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1E000.pdf",
+                            "title": "1E000-1E02F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-018-gothic",
+                    "name": "Gothic",
+                    "className": "mb",
+                    "href": "PDF/U10330.pdf",
+                    "title": "10330-1034F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-019-greek",
+                    "name": "Greek",
+                    "className": "mb",
+                    "href": "PDF/U0370.pdf",
+                    "title": "0370-03FF",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-020-greek-extended",
+                            "name": "Greek Extended",
+                            "className": "sb",
+                            "href": "PDF/U1F00.pdf",
+                            "title": "1F00-1FFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-021-ancient-greek-numbers",
+                            "name": "Ancient Greek Numbers",
+                            "className": "sb",
+                            "href": "PDF/U10140.pdf",
+                            "title": "10140-1018F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-022-latin",
+                    "name": "Latin",
+                    "className": "mb",
+                    "href": "PDF/U0000.pdf",
+                    "title": "0000-007F",
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-023-basic-latin-ascii",
+                            "name": "Basic Latin (ASCII)",
+                            "className": "sb",
+                            "href": "PDF/U0000.pdf",
+                            "title": "0000-007F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-024-latin-1-supplement",
+                            "name": "Latin-1 Supplement",
+                            "className": "sb",
+                            "href": "PDF/U0080.pdf",
+                            "title": "0080-00FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-025-latin-extended-a",
+                            "name": "Latin Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U0100.pdf",
+                            "title": "0100-017F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-026-latin-extended-b",
+                            "name": "Latin Extended-B",
+                            "className": "sb",
+                            "href": "PDF/U0180.pdf",
+                            "title": "0180-024F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-027-latin-extended-c",
+                            "name": "Latin Extended-C",
+                            "className": "sb",
+                            "href": "PDF/U2C60.pdf",
+                            "title": "2C60-2C7F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-028-latin-extended-d",
+                            "name": "Latin Extended-D",
+                            "className": "sb",
+                            "href": "PDF/UA720.pdf",
+                            "title": "A720-A7FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-029-latin-extended-e",
+                            "name": "Latin Extended-E",
+                            "className": "sb",
+                            "href": "PDF/UAB30.pdf",
+                            "title": "AB30-AB6F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-030-latin-extended-f",
+                            "name": "Latin Extended-F",
+                            "className": "sb",
+                            "href": "PDF/U10780.pdf",
+                            "title": "10780–107BF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-031-latin-extended-g",
+                            "name": "Latin Extended-G",
+                            "className": "sb",
+                            "href": "PDF/U1DF00.pdf",
+                            "title": "1DF00–1DFFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-032-latin-extended-additional",
+                            "name": "Latin Extended Additional",
+                            "className": "sb",
+                            "href": "PDF/U1E00.pdf",
+                            "title": "1E00-1EFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-033-latin-ligatures",
+                            "name": "Latin Ligatures",
+                            "className": "pb",
+                            "href": "PDF/UFB00.pdf",
+                            "title": "FB00-FB06",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-034-fullwidth-latin-letters",
+                            "name": "Fullwidth Latin Letters",
+                            "className": "pb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FF00-FF5E",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-035-ipa-extensions",
+                            "name": "IPA Extensions",
+                            "className": "sb",
+                            "href": "PDF/U0250.pdf",
+                            "title": "0250-02AF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-036-phonetic-extensions",
+                            "name": "Phonetic Extensions",
+                            "className": "sb",
+                            "href": "PDF/U1D00.pdf",
+                            "title": "1D00-1D7F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-037-phonetic-extensions-supplement",
+                            "name": "Phonetic Extensions Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1D80.pdf",
+                            "title": "1D80-1DBF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-038-linear-a",
+                    "name": "Linear A",
+                    "className": "mb",
+                    "href": "PDF/U10600.pdf",
+                    "title": "10600-1077F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-039-linear-b",
+                    "name": "Linear B",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "scripts-01-european-scripts-040-linear-b-syllabary",
+                            "name": "Linear B Syllabary",
+                            "className": "sb",
+                            "href": "PDF/U10000.pdf",
+                            "title": "10000-1007F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-041-linear-b-ideograms",
+                            "name": "Linear B Ideograms",
+                            "className": "sb",
+                            "href": "PDF/U10080.pdf",
+                            "title": "10080-100FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-01-european-scripts-042-aegean-numbers",
+                            "name": "Aegean Numbers",
+                            "className": "sb",
+                            "href": "PDF/U10100.pdf",
+                            "title": "10100-1013F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-01-european-scripts-043-ogham",
+                    "name": "Ogham",
+                    "className": "mb",
+                    "href": "PDF/U1680.pdf",
+                    "title": "1680-169F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-044-old-hungarian",
+                    "name": "Old Hungarian",
+                    "className": "mb",
+                    "href": "PDF/U10C80.pdf",
+                    "title": "10C80-10CFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-045-old-italic",
+                    "name": "Old Italic",
+                    "className": "mb",
+                    "href": "PDF/U10300.pdf",
+                    "title": "10300-1032F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-046-old-permic",
+                    "name": "Old Permic",
+                    "className": "mb",
+                    "href": "PDF/U10350.pdf",
+                    "title": "10350-1037F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-047-phaistos-disc",
+                    "name": "Phaistos Disc",
+                    "className": "mb",
+                    "href": "PDF/U101D0.pdf",
+                    "title": "101D0-101FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-048-runic",
+                    "name": "Runic",
+                    "className": "mb",
+                    "href": "PDF/U16A0.pdf",
+                    "title": "16A0-16FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-049-shavian",
+                    "name": "Shavian",
+                    "className": "mb",
+                    "href": "PDF/U10450.pdf",
+                    "title": "10450-1047F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-050-todhri",
+                    "name": "Todhri",
+                    "className": "mb",
+                    "href": "PDF/U105C0.pdf",
+                    "title": "105C0-105FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-01-european-scripts-051-vithkuqi",
+                    "name": "Vithkuqi",
+                    "className": "mb",
+                    "href": "PDF/U10570.pdf",
+                    "title": "10570–105BF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-02-modifier-letters",
+            "name": "Modifier Letters",
+            "entries": [
+                {
+                    "id": "scripts-02-modifier-letters-052-modifier-tone-letters",
+                    "name": "Modifier Tone Letters",
+                    "className": "mb",
+                    "href": "PDF/UA700.pdf",
+                    "title": "A700-A71F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-02-modifier-letters-053-spacing-modifier-letters",
+                    "name": "Spacing Modifier Letters",
+                    "className": "mb",
+                    "href": "PDF/U02B0.pdf",
+                    "title": "02B0-02FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-02-modifier-letters-054-superscripts-and-subscripts",
+                    "name": "Superscripts and Subscripts",
+                    "className": "mb",
+                    "href": "PDF/U2070.pdf",
+                    "title": "2070-209F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-03-combining-marks",
+            "name": "Combining Marks",
+            "entries": [
+                {
+                    "id": "scripts-03-combining-marks-055-combining-diacritical-marks",
+                    "name": "Combining Diacritical Marks",
+                    "className": "mb",
+                    "href": "PDF/U0300.pdf",
+                    "title": "0300-036F",
+                    "children": [
+                        {
+                            "id": "scripts-03-combining-marks-056-combining-diacritical-marks-extended",
+                            "name": "Combining Diacritical Marks Extended",
+                            "className": "sb",
+                            "href": "PDF/U1AB0.pdf",
+                            "title": "1AB0-1AFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-03-combining-marks-057-combining-diacritical-marks-supplement",
+                            "name": "Combining Diacritical Marks Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1DC0.pdf",
+                            "title": "1DC0-1DFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-03-combining-marks-058-combining-diacritical-marks-for-symbols",
+                    "name": "Combining Diacritical Marks for Symbols",
+                    "className": "mb",
+                    "href": "PDF/U20D0.pdf",
+                    "title": "20D0-20FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-03-combining-marks-059-combining-half-marks",
+                    "name": "Combining Half Marks",
+                    "className": "mb",
+                    "href": "PDF/UFE20.pdf",
+                    "title": "FE20-FE2F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-04-miscellaneous",
+            "name": "Miscellaneous",
+            "entries": [
+                {
+                    "id": "scripts-04-miscellaneous-060-alphabetic-presentation-forms",
+                    "name": "Alphabetic Presentation Forms",
+                    "className": "sb",
+                    "href": "PDF/UFB00.pdf",
+                    "title": "FB00-FB4F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-04-miscellaneous-061-ascii-characters",
+                    "name": "ASCII Characters",
+                    "className": "pb",
+                    "href": "PDF/U0000.pdf",
+                    "title": "0000-007F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-04-miscellaneous-062-halfwidth-and-fullwidth-forms",
+                    "name": "Halfwidth and Fullwidth Forms",
+                    "className": "sb",
+                    "href": "PDF/UFF00.pdf",
+                    "title": "FF00-FFEF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-05-african-scripts",
+            "name": "African Scripts",
+            "entries": [
+                {
+                    "id": "scripts-05-african-scripts-063-adlam",
+                    "name": "Adlam",
+                    "className": "mb",
+                    "href": "PDF/U1E900.pdf",
+                    "title": "1E900-1E95F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-064-bamum",
+                    "name": "Bamum",
+                    "className": "mb",
+                    "href": "PDF/UA6A0.pdf",
+                    "title": "A6A0-A6FF",
+                    "children": [
+                        {
+                            "id": "scripts-05-african-scripts-065-bamum-supplement",
+                            "name": "Bamum Supplement",
+                            "className": "sb",
+                            "href": "PDF/U16800.pdf",
+                            "title": "16800-16A3F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-05-african-scripts-066-bassa-vah",
+                    "name": "Bassa Vah",
+                    "className": "mb",
+                    "href": "PDF/U16AD0.pdf",
+                    "title": "16AD0-16AFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-067-beria-erfe",
+                    "name": "Beria Erfe",
+                    "className": "mb",
+                    "href": "PDF/U16EA0.pdf",
+                    "title": "16EA0-16EDF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-068-coptic",
+                    "name": "Coptic",
+                    "className": "mb",
+                    "href": "PDF/U2C80.pdf",
+                    "title": "2C80-2CFF",
+                    "children": [
+                        {
+                            "id": "scripts-05-african-scripts-069-coptic-in-greek-block",
+                            "name": "Coptic in Greek block",
+                            "className": "pb",
+                            "href": "PDF/U0370.pdf",
+                            "title": "03E2-03EF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-070-coptic-epact-numbers",
+                            "name": "Coptic Epact Numbers",
+                            "className": "sb",
+                            "href": "PDF/U102E0.pdf",
+                            "title": "102E0-102FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-05-african-scripts-071-egyptian-hieroglyphs",
+                    "name": "Egyptian Hieroglyphs",
+                    "className": "mb",
+                    "href": "PDF/U13000.pdf",
+                    "title": "13000-1342F",
+                    "children": [
+                        {
+                            "id": "scripts-05-african-scripts-072-egyptian-hieroglyph-format-controls",
+                            "name": "Egyptian Hieroglyph Format Controls",
+                            "className": "sb",
+                            "href": "PDF/U13430.pdf",
+                            "title": "13430-1345F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-073-egyptian-hieroglyphs-extended-a",
+                            "name": "Egyptian Hieroglyphs Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U13460.pdf",
+                            "title": "13460-1355F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-05-african-scripts-074-ethiopic",
+                    "name": "Ethiopic",
+                    "className": "mb",
+                    "href": "PDF/U1200.pdf",
+                    "title": "1200-137F",
+                    "children": [
+                        {
+                            "id": "scripts-05-african-scripts-075-ethiopic-supplement",
+                            "name": "Ethiopic Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1380.pdf",
+                            "title": "1380-139F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-076-ethiopic-extended",
+                            "name": "Ethiopic Extended",
+                            "className": "sb",
+                            "href": "PDF/U2D80.pdf",
+                            "title": "2D80-2DDF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-077-ethiopic-extended-a",
+                            "name": "Ethiopic Extended-A",
+                            "className": "sb",
+                            "href": "PDF/UAB00.pdf",
+                            "title": "AB00-AB2F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-078-ethiopic-extended-b",
+                            "name": "Ethiopic Extended-B",
+                            "className": "sb",
+                            "href": "PDF/U1E7E0.pdf",
+                            "title": "1E7E0–1E7FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-05-african-scripts-079-garay",
+                    "name": "Garay",
+                    "className": "mb",
+                    "href": "PDF/U10D40.pdf",
+                    "title": "10D40-10D8F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-080-medefaidrin",
+                    "name": "Medefaidrin",
+                    "className": "mb",
+                    "href": "PDF/U16E40.pdf",
+                    "title": "16E40-16E9F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-081-mende-kikakui",
+                    "name": "Mende Kikakui",
+                    "className": "mb",
+                    "href": "PDF/U1E800.pdf",
+                    "title": "1E800-1E8DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-082-meroitic",
+                    "name": "Meroitic",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "scripts-05-african-scripts-083-meroitic-cursive",
+                            "name": "Meroitic Cursive",
+                            "className": "sb",
+                            "href": "PDF/U109A0.pdf",
+                            "title": "109A0-109FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-05-african-scripts-084-meroitic-hieroglyphs",
+                            "name": "Meroitic Hieroglyphs",
+                            "className": "sb",
+                            "href": "PDF/U10980.pdf",
+                            "title": "10980-1099F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-05-african-scripts-085-n-ko",
+                    "name": "N'Ko",
+                    "className": "mb",
+                    "href": "PDF/U07C0.pdf",
+                    "title": "07C0-07FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-086-osmanya",
+                    "name": "Osmanya",
+                    "className": "mb",
+                    "href": "PDF/U10480.pdf",
+                    "title": "10480-104AF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-087-tifinagh",
+                    "name": "Tifinagh",
+                    "className": "mb",
+                    "href": "PDF/U2D30.pdf",
+                    "title": "2D30-2D7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-05-african-scripts-088-vai",
+                    "name": "Vai",
+                    "className": "mb",
+                    "href": "PDF/UA500.pdf",
+                    "title": "A500-A63F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-06-west-asian-scripts",
+            "name": "West Asian Scripts",
+            "entries": [
+                {
+                    "id": "scripts-06-west-asian-scripts-089-anatolian-hieroglyphs",
+                    "name": "Anatolian Hieroglyphs",
+                    "className": "mb",
+                    "href": "PDF/U14400.pdf",
+                    "title": "14400-1467F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-090-arabic",
+                    "name": "Arabic",
+                    "className": "mb",
+                    "href": "PDF/U0600.pdf",
+                    "title": "0600-06FF",
+                    "children": [
+                        {
+                            "id": "scripts-06-west-asian-scripts-091-arabic-supplement",
+                            "name": "Arabic Supplement",
+                            "className": "sb",
+                            "href": "PDF/U0750.pdf",
+                            "title": "0750-077F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-092-arabic-extended-a",
+                            "name": "Arabic Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U08A0.pdf",
+                            "title": "08A0-08FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-093-arabic-extended-b",
+                            "name": "Arabic Extended-B",
+                            "className": "sb",
+                            "href": "PDF/U0870.pdf",
+                            "title": "0870–089F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-094-arabic-extended-c",
+                            "name": "Arabic Extended-C",
+                            "className": "sb",
+                            "href": "PDF/U10EC0.pdf",
+                            "title": "10EC0–10EFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-095-arabic-presentation-forms-a",
+                            "name": "Arabic Presentation Forms-A",
+                            "className": "sb",
+                            "href": "PDF/UFB50.pdf",
+                            "title": "FB50-FDFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-096-arabic-presentation-forms-b",
+                            "name": "Arabic Presentation Forms-B",
+                            "className": "sb",
+                            "href": "PDF/UFE70.pdf",
+                            "title": "FE70-FEFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-097-aramaic-imperial",
+                    "name": "Aramaic, Imperial",
+                    "className": "mb",
+                    "href": "PDF/U10840.pdf",
+                    "title": "10840-1085F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-098-avestan",
+                    "name": "Avestan",
+                    "className": "mb",
+                    "href": "PDF/U10B00.pdf",
+                    "title": "10B00-10B3F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-099-carian",
+                    "name": "Carian",
+                    "className": "mb",
+                    "href": "PDF/U102A0.pdf",
+                    "title": "102A0-102DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-100-chorasmian",
+                    "name": "Chorasmian",
+                    "className": "mb",
+                    "href": "PDF/U10FB0.pdf",
+                    "title": "10FB0–10FDF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-101-cuneiform",
+                    "name": "Cuneiform",
+                    "className": "mb",
+                    "href": "PDF/U12000.pdf",
+                    "title": "12000-123FF",
+                    "children": [
+                        {
+                            "id": "scripts-06-west-asian-scripts-102-cuneiform-numbers-and-punctuation",
+                            "name": "Cuneiform Numbers and Punctuation",
+                            "className": "sb",
+                            "href": "PDF/U12400.pdf",
+                            "title": "12400-1247F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-103-archaic-cuneiform-numbers",
+                            "name": "Archaic Cuneiform Numbers",
+                            "className": "sb",
+                            "href": "PDF/U12550.pdf",
+                            "title": "12550-1268F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-104-early-dynastic-cuneiform",
+                            "name": "Early Dynastic Cuneiform",
+                            "className": "sb",
+                            "href": "PDF/U12480.pdf",
+                            "title": "12480-1254F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-105-old-persian",
+                            "name": "Old Persian",
+                            "className": "sb",
+                            "href": "PDF/U103A0.pdf",
+                            "title": "103A0-103DF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-06-west-asian-scripts-106-ugaritic",
+                            "name": "Ugaritic",
+                            "className": "sb",
+                            "href": "PDF/U10380.pdf",
+                            "title": "10380-1039F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-107-elymaic",
+                    "name": "Elymaic",
+                    "className": "mb",
+                    "href": "PDF/U10FE0.pdf",
+                    "title": "10FE0-10FFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-108-hatran",
+                    "name": "Hatran",
+                    "className": "mb",
+                    "href": "PDF/U108E0.pdf",
+                    "title": "108E0-108FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-109-hebrew",
+                    "name": "Hebrew",
+                    "className": "mb",
+                    "href": "PDF/U0590.pdf",
+                    "title": "0590-05FF",
+                    "children": [
+                        {
+                            "id": "scripts-06-west-asian-scripts-110-hebrew-presentation-forms",
+                            "name": "Hebrew Presentation Forms",
+                            "className": "pb",
+                            "href": "PDF/UFB00.pdf",
+                            "title": "FB1D-FB4F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-111-lycian",
+                    "name": "Lycian",
+                    "className": "mb",
+                    "href": "PDF/U10280.pdf",
+                    "title": "10280-1029F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-112-lydian",
+                    "name": "Lydian",
+                    "className": "mb",
+                    "href": "PDF/U10920.pdf",
+                    "title": "10920-1093F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-113-mandaic",
+                    "name": "Mandaic",
+                    "className": "mb",
+                    "href": "PDF/U0840.pdf",
+                    "title": "0840-085F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-114-nabataean",
+                    "name": "Nabataean",
+                    "className": "mb",
+                    "href": "PDF/U10880.pdf",
+                    "title": "10880-108AF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-115-old-north-arabian",
+                    "name": "Old North Arabian",
+                    "className": "mb",
+                    "href": "PDF/U10A80.pdf",
+                    "title": "10A80-10A9F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-116-old-south-arabian",
+                    "name": "Old South Arabian",
+                    "className": "mb",
+                    "href": "PDF/U10A60.pdf",
+                    "title": "10A60-10A7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-117-pahlavi-inscriptional",
+                    "name": "Pahlavi, Inscriptional",
+                    "className": "mb",
+                    "href": "PDF/U10B60.pdf",
+                    "title": "10B60-10B7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-118-pahlavi-psalter",
+                    "name": "Pahlavi, Psalter",
+                    "className": "mb",
+                    "href": "PDF/U10B80.pdf",
+                    "title": "10B80-10BAF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-119-palmyrene",
+                    "name": "Palmyrene",
+                    "className": "mb",
+                    "href": "PDF/U10860.pdf",
+                    "title": "10860-1087F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-120-parthian-inscriptional",
+                    "name": "Parthian, Inscriptional",
+                    "className": "mb",
+                    "href": "PDF/U10B40.pdf",
+                    "title": "10B40-10B5F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-121-phoenician",
+                    "name": "Phoenician",
+                    "className": "mb",
+                    "href": "PDF/U10900.pdf",
+                    "title": "10900-1091F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-122-samaritan",
+                    "name": "Samaritan",
+                    "className": "mb",
+                    "href": "PDF/U0800.pdf",
+                    "title": "0800-083F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-123-sidetic",
+                    "name": "Sidetic",
+                    "className": "mb",
+                    "href": "PDF/U10940.pdf",
+                    "title": "10940-1095F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-124-syriac",
+                    "name": "Syriac",
+                    "className": "mb",
+                    "href": "PDF/U0700.pdf",
+                    "title": "0700-074F",
+                    "children": [
+                        {
+                            "id": "scripts-06-west-asian-scripts-125-syriac-supplement",
+                            "name": "Syriac Supplement",
+                            "className": "pb",
+                            "href": "PDF/U0860.pdf",
+                            "title": "0860–086F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-06-west-asian-scripts-126-yezidi",
+                    "name": "Yezidi",
+                    "className": "mb",
+                    "href": "PDF/U10E80.pdf",
+                    "title": "10E80–10EBF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-07-central-asian-scripts",
+            "name": "Central Asian Scripts",
+            "entries": [
+                {
+                    "id": "scripts-07-central-asian-scripts-127-manichaean",
+                    "name": "Manichaean",
+                    "className": "mb",
+                    "href": "PDF/U10AC0.pdf",
+                    "title": "10AC0-10AFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-128-marchen",
+                    "name": "Marchen",
+                    "className": "mb",
+                    "href": "PDF/U11C70.pdf",
+                    "title": "11C70-11CBF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-129-mongolian",
+                    "name": "Mongolian",
+                    "className": "mb",
+                    "href": "PDF/U1800.pdf",
+                    "title": "1800-18AF",
+                    "children": [
+                        {
+                            "id": "scripts-07-central-asian-scripts-130-mongolian-supplement",
+                            "name": "Mongolian Supplement",
+                            "className": "sb",
+                            "href": "PDF/U11660.pdf",
+                            "title": "11660-1167F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-131-old-sogdian",
+                    "name": "Old Sogdian",
+                    "className": "mb",
+                    "href": "PDF/U10F00.pdf",
+                    "title": "10F00-10F2F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-132-old-turkic",
+                    "name": "Old Turkic",
+                    "className": "mb",
+                    "href": "PDF/U10C00.pdf",
+                    "title": "10C00-10C4F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-133-old-uyghur",
+                    "name": "Old Uyghur",
+                    "className": "mb",
+                    "href": "PDF/U10F70.pdf",
+                    "title": "10F70–10FAF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-134-phags-pa",
+                    "name": "Phags-Pa",
+                    "className": "mb",
+                    "href": "PDF/UA840.pdf",
+                    "title": "A840-A87F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-135-sogdian",
+                    "name": "Sogdian",
+                    "className": "mb",
+                    "href": "PDF/U10F30.pdf",
+                    "title": "10F30-10F6F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-136-soyombo",
+                    "name": "Soyombo",
+                    "className": "mb",
+                    "href": "PDF/U11A50.pdf",
+                    "title": "11A50–11AAF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-137-tibetan",
+                    "name": "Tibetan",
+                    "className": "mb",
+                    "href": "PDF/U0F00.pdf",
+                    "title": "0F00-0FFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-07-central-asian-scripts-138-zanabazar-square",
+                    "name": "Zanabazar Square",
+                    "className": "mb",
+                    "href": "PDF/U11A00.pdf",
+                    "title": "11A00–11A4F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-08-south-asian-scripts",
+            "name": "South Asian Scripts",
+            "entries": [
+                {
+                    "id": "scripts-08-south-asian-scripts-139-ahom",
+                    "name": "Ahom",
+                    "className": "mb",
+                    "href": "PDF/U11700.pdf",
+                    "title": "11700-1174F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-140-bengali-and-assamese",
+                    "name": "Bengali and Assamese",
+                    "className": "mb",
+                    "href": "PDF/U0980.pdf",
+                    "title": "0980-09FF",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-141-bengali-supplement",
+                            "name": "Bengali Supplement",
+                            "className": "sb",
+                            "href": "PDF/U11DF0.pdf",
+                            "title": "11DF0-11DFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-142-bhaiksuki",
+                    "name": "Bhaiksuki",
+                    "className": "mb",
+                    "href": "PDF/U11C00.pdf",
+                    "title": "11C00-11C6F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-143-brahmi",
+                    "name": "Brahmi",
+                    "className": "mb",
+                    "href": "PDF/U11000.pdf",
+                    "title": "11000-1107F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-144-chakma",
+                    "name": "Chakma",
+                    "className": "mb",
+                    "href": "PDF/U11100.pdf",
+                    "title": "11100-1114F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-145-devanagari",
+                    "name": "Devanagari",
+                    "className": "mb",
+                    "href": "PDF/U0900.pdf",
+                    "title": "0900-097F",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-146-devanagari-extended",
+                            "name": "Devanagari Extended",
+                            "className": "sb",
+                            "href": "PDF/UA8E0.pdf",
+                            "title": "A8E0-A8FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-08-south-asian-scripts-147-devanagari-extended-a",
+                            "name": "Devanagari Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U11B00.pdf",
+                            "title": "11B00–11B5F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-148-dives-akuru",
+                    "name": "Dives Akuru",
+                    "className": "mb",
+                    "href": "PDF/U11900.pdf",
+                    "title": "11900–1195F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-149-dogra",
+                    "name": "Dogra",
+                    "className": "mb",
+                    "href": "PDF/U11800.pdf",
+                    "title": "11800-1184F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-150-grantha",
+                    "name": "Grantha",
+                    "className": "mb",
+                    "href": "PDF/U11300.pdf",
+                    "title": "11300-1137F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-151-gujarati",
+                    "name": "Gujarati",
+                    "className": "mb",
+                    "href": "PDF/U0A80.pdf",
+                    "title": "0A80-0AFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-152-gunjala-gondi",
+                    "name": "Gunjala Gondi",
+                    "className": "mb",
+                    "href": "PDF/U11D60.pdf",
+                    "title": "11D60-11DAF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-153-gurmukhi",
+                    "name": "Gurmukhi",
+                    "className": "mb",
+                    "href": "PDF/U0A00.pdf",
+                    "title": "0A00-0A7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-154-gurung-khema",
+                    "name": "Gurung Khema",
+                    "className": "mb",
+                    "href": "PDF/U16100.pdf",
+                    "title": "16100-1613F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-155-kaithi",
+                    "name": "Kaithi",
+                    "className": "mb",
+                    "href": "PDF/U11080.pdf",
+                    "title": "11080-110CF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-156-kannada",
+                    "name": "Kannada",
+                    "className": "mb",
+                    "href": "PDF/U0C80.pdf",
+                    "title": "0C80-0CFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-157-kharoshthi",
+                    "name": "Kharoshthi",
+                    "className": "mb",
+                    "href": "PDF/U10A00.pdf",
+                    "title": "10A00-10A5F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-158-khojki",
+                    "name": "Khojki",
+                    "className": "mb",
+                    "href": "PDF/U11200.pdf",
+                    "title": "11200-1124F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-159-kirat-rai",
+                    "name": "Kirat Rai",
+                    "className": "mb",
+                    "href": "PDF/U16D40.pdf",
+                    "title": "16D40-16D7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-160-khudawadi",
+                    "name": "Khudawadi",
+                    "className": "mb",
+                    "href": "PDF/U112B0.pdf",
+                    "title": "112B0-112FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-161-lepcha",
+                    "name": "Lepcha",
+                    "className": "mb",
+                    "href": "PDF/U1C00.pdf",
+                    "title": "1C00-1C4F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-162-limbu",
+                    "name": "Limbu",
+                    "className": "mb",
+                    "href": "PDF/U1900.pdf",
+                    "title": "1900-194F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-163-mahajani",
+                    "name": "Mahajani",
+                    "className": "mb",
+                    "href": "PDF/U11150.pdf",
+                    "title": "11150-1117F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-164-malayalam",
+                    "name": "Malayalam",
+                    "className": "mb",
+                    "href": "PDF/U0D00.pdf",
+                    "title": "0D00-0D7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-165-masaram-gondi",
+                    "name": "Masaram Gondi",
+                    "className": "mb",
+                    "href": "PDF/U11D00.pdf",
+                    "title": "11D00–11D5F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-166-meetei-mayek",
+                    "name": "Meetei Mayek",
+                    "className": "mb",
+                    "href": "PDF/UABC0.pdf",
+                    "title": "ABC0-ABFF",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-167-meetei-mayek-extensions",
+                            "name": "Meetei Mayek Extensions",
+                            "className": "sb",
+                            "href": "PDF/UAAE0.pdf",
+                            "title": "AAE0-AAFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-168-modi",
+                    "name": "Modi",
+                    "className": "mb",
+                    "href": "PDF/U11600.pdf",
+                    "title": "11600-1165F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-169-mro",
+                    "name": "Mro",
+                    "className": "mb",
+                    "href": "PDF/U16A40.pdf",
+                    "title": "16A40-16A6F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-170-multani",
+                    "name": "Multani",
+                    "className": "mb",
+                    "href": "PDF/U11280.pdf",
+                    "title": "11280-112AF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-171-nag-mundari",
+                    "name": "Nag Mundari",
+                    "className": "mb",
+                    "href": "PDF/U1E4D0.pdf",
+                    "title": "1E4D0–1E4FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-172-nandinagari",
+                    "name": "Nandinagari",
+                    "className": "mb",
+                    "href": "PDF/U119A0.pdf",
+                    "title": "119A0-119FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-173-newa",
+                    "name": "Newa",
+                    "className": "mb",
+                    "href": "PDF/U11400.pdf",
+                    "title": "11400-1147F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-174-ol-chiki",
+                    "name": "Ol Chiki",
+                    "className": "mb",
+                    "href": "PDF/U1C50.pdf",
+                    "title": "1C50-1C7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-175-ol-onal",
+                    "name": "Ol Onal",
+                    "className": "mb",
+                    "href": "PDF/U1E5D0.pdf",
+                    "title": "1E5D0-1E5FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-176-oriya-odia",
+                    "name": "Oriya (Odia)",
+                    "className": "mb",
+                    "href": "PDF/U0B00.pdf",
+                    "title": "0B00-0B7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-177-saurashtra",
+                    "name": "Saurashtra",
+                    "className": "mb",
+                    "href": "PDF/UA880.pdf",
+                    "title": "A880-A8DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-178-sharada",
+                    "name": "Sharada",
+                    "className": "mb",
+                    "href": "PDF/U11180.pdf",
+                    "title": "11180-111DF",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-179-sharada-supplement",
+                            "name": "Sharada Supplement",
+                            "className": "sb",
+                            "href": "PDF/U11B60.pdf",
+                            "title": "11B60-11B7F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-180-siddham",
+                    "name": "Siddham",
+                    "className": "mb",
+                    "href": "PDF/U11580.pdf",
+                    "title": "11580-115FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-181-sinhala",
+                    "name": "Sinhala",
+                    "className": "mb",
+                    "href": "PDF/U0D80.pdf",
+                    "title": "0D80-0DFF",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-182-sinhala-archaic-numbers",
+                            "name": "Sinhala Archaic Numbers",
+                            "className": "sb",
+                            "href": "PDF/U111E0.pdf",
+                            "title": "111E0-111FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-183-sora-sompeng",
+                    "name": "Sora Sompeng",
+                    "className": "mb",
+                    "href": "PDF/U110D0.pdf",
+                    "title": "110D0-110FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-184-sunuwar",
+                    "name": "Sunuwar",
+                    "className": "mb",
+                    "href": "PDF/U11BC0.pdf",
+                    "title": "11BC0-11BFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-185-syloti-nagri",
+                    "name": "Syloti Nagri",
+                    "className": "mb",
+                    "href": "PDF/UA800.pdf",
+                    "title": "A800-A82F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-186-takri",
+                    "name": "Takri",
+                    "className": "mb",
+                    "href": "PDF/U11680.pdf",
+                    "title": "11680-116CF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-187-tamil",
+                    "name": "Tamil",
+                    "className": "mb",
+                    "href": "PDF/U0B80.pdf",
+                    "title": "0B80-0BFF",
+                    "children": [
+                        {
+                            "id": "scripts-08-south-asian-scripts-188-tamil-supplement",
+                            "name": "Tamil Supplement",
+                            "className": "sb",
+                            "href": "PDF/U11FC0.pdf",
+                            "title": "11FC0-11FFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-189-telugu",
+                    "name": "Telugu",
+                    "className": "mb",
+                    "href": "PDF/U0C00.pdf",
+                    "title": "0C00-0C7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-190-thaana",
+                    "name": "Thaana",
+                    "className": "mb",
+                    "href": "PDF/U0780.pdf",
+                    "title": "0780-07BF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-191-tirhuta",
+                    "name": "Tirhuta",
+                    "className": "mb",
+                    "href": "PDF/U11480.pdf",
+                    "title": "11480-114DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-192-tolong-siki",
+                    "name": "Tolong Siki",
+                    "className": "mb",
+                    "href": "PDF/U11DB0.pdf",
+                    "title": "11DB0-11DEF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-193-toto",
+                    "name": "Toto",
+                    "className": "mb",
+                    "href": "PDF/U1E290.pdf",
+                    "title": "1E290–1E2BF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-194-tulu-tigalari",
+                    "name": "Tulu-Tigalari",
+                    "className": "mb",
+                    "href": "PDF/U11380.pdf",
+                    "title": "11380–113FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-195-vedic-extensions",
+                    "name": "Vedic Extensions",
+                    "className": "mb",
+                    "href": "PDF/U1CD0.pdf",
+                    "title": "1CD0-1CFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-196-wancho",
+                    "name": "Wancho",
+                    "className": "mb",
+                    "href": "PDF/U1E2C0.pdf",
+                    "title": "1E2C0-1E2FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-08-south-asian-scripts-197-warang-citi",
+                    "name": "Warang Citi",
+                    "className": "mb",
+                    "href": "PDF/U118A0.pdf",
+                    "title": "118A0-118FF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-09-southeast-asian-scripts",
+            "name": "Southeast Asian Scripts",
+            "entries": [
+                {
+                    "id": "scripts-09-southeast-asian-scripts-198-cham",
+                    "name": "Cham",
+                    "className": "mb",
+                    "href": "PDF/UAA00.pdf",
+                    "title": "AA00-AA5F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-199-hanifi-rohingya",
+                    "name": "Hanifi Rohingya",
+                    "className": "mb",
+                    "href": "PDF/U10D00.pdf",
+                    "title": "10D00-10D3F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-200-kayah-li",
+                    "name": "Kayah Li",
+                    "className": "mb",
+                    "href": "PDF/UA900.pdf",
+                    "title": "A900-A92F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-201-khmer",
+                    "name": "Khmer",
+                    "className": "mb",
+                    "href": "PDF/U1780.pdf",
+                    "title": "1780-17FF",
+                    "children": [
+                        {
+                            "id": "scripts-09-southeast-asian-scripts-202-khmer-symbols",
+                            "name": "Khmer Symbols",
+                            "className": "sb",
+                            "href": "PDF/U19E0.pdf",
+                            "title": "19E0-19FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-203-lao",
+                    "name": "Lao",
+                    "className": "mb",
+                    "href": "PDF/U0E80.pdf",
+                    "title": "0E80-0EFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-204-myanmar",
+                    "name": "Myanmar",
+                    "className": "mb",
+                    "href": "PDF/U1000.pdf",
+                    "title": "1000-109F",
+                    "children": [
+                        {
+                            "id": "scripts-09-southeast-asian-scripts-205-myanmar-extended-a",
+                            "name": "Myanmar Extended-A",
+                            "className": "sb",
+                            "href": "PDF/UAA60.pdf",
+                            "title": "AA60-AA7F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-09-southeast-asian-scripts-206-myanmar-extended-b",
+                            "name": "Myanmar Extended-B",
+                            "className": "sb",
+                            "href": "PDF/UA9E0.pdf",
+                            "title": "A9E0-A9FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-09-southeast-asian-scripts-207-myanmar-extended-c",
+                            "name": "Myanmar Extended-C",
+                            "className": "sb",
+                            "href": "PDF/U116D0.pdf",
+                            "title": "116D0-116FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-208-new-tai-lue",
+                    "name": "New Tai Lue",
+                    "className": "mb",
+                    "href": "PDF/U1980.pdf",
+                    "title": "1980-19DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-209-nyiakeng-puachue-hmong",
+                    "name": "Nyiakeng Puachue Hmong",
+                    "className": "mb",
+                    "href": "PDF/U1E100.pdf",
+                    "title": "1E100-1E14F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-210-pahawh-hmong",
+                    "name": "Pahawh Hmong",
+                    "className": "mb",
+                    "href": "PDF/U16B00.pdf",
+                    "title": "16B00-16B8F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-211-pau-cin-hau",
+                    "name": "Pau Cin Hau",
+                    "className": "mb",
+                    "href": "PDF/U11AC0.pdf",
+                    "title": "11AC0-11AFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-212-tai-le",
+                    "name": "Tai Le",
+                    "className": "mb",
+                    "href": "PDF/U1950.pdf",
+                    "title": "1950-197F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-213-tai-tham",
+                    "name": "Tai Tham",
+                    "className": "mb",
+                    "href": "PDF/U1A20.pdf",
+                    "title": "1A20-1AAF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-214-tai-viet",
+                    "name": "Tai Viet",
+                    "className": "mb",
+                    "href": "PDF/UAA80.pdf",
+                    "title": "AA80-AADF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-215-tai-yo",
+                    "name": "Tai Yo",
+                    "className": "mb",
+                    "href": "PDF/U1E6C0.pdf",
+                    "title": "1E6C0-1E6FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-216-tangsa",
+                    "name": "Tangsa",
+                    "className": "mb",
+                    "href": "PDF/U16A70.pdf",
+                    "title": "16A70–16ACF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-09-southeast-asian-scripts-217-thai",
+                    "name": "Thai",
+                    "className": "mb",
+                    "href": "PDF/U0E00.pdf",
+                    "title": "0E00-0E7F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-10-indonesian-and-philippine-scripts",
+            "name": "Indonesian & Philippine Scripts",
+            "entries": [
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-218-balinese",
+                    "name": "Balinese",
+                    "className": "mb",
+                    "href": "PDF/U1B00.pdf",
+                    "title": "1B00-1B7F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-219-batak",
+                    "name": "Batak",
+                    "className": "mb",
+                    "href": "PDF/U1BC0.pdf",
+                    "title": "1BC0-1BFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-220-buginese",
+                    "name": "Buginese",
+                    "className": "mb",
+                    "href": "PDF/U1A00.pdf",
+                    "title": "1A00-1A1F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-221-buhid",
+                    "name": "Buhid",
+                    "className": "mb",
+                    "href": "PDF/U1740.pdf",
+                    "title": "1740-175F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-222-hanunoo",
+                    "name": "Hanunoo",
+                    "className": "mb",
+                    "href": "PDF/U1720.pdf",
+                    "title": "1720-173F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-223-javanese",
+                    "name": "Javanese",
+                    "className": "mb",
+                    "href": "PDF/UA980.pdf",
+                    "title": "A980-A9DF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-224-kawi",
+                    "name": "Kawi",
+                    "className": "mb",
+                    "href": "PDF/U11F00.pdf",
+                    "title": "11F00–11F5F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-225-makasar",
+                    "name": "Makasar",
+                    "className": "mb",
+                    "href": "PDF/U11EE0.pdf",
+                    "title": "11EE0-11EFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-226-rejang",
+                    "name": "Rejang",
+                    "className": "mb",
+                    "href": "PDF/UA930.pdf",
+                    "title": "A930-A95F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-227-sundanese",
+                    "name": "Sundanese",
+                    "className": "mb",
+                    "href": "PDF/U1B80.pdf",
+                    "title": "1B80-1BBF",
+                    "children": [
+                        {
+                            "id": "scripts-10-indonesian-and-philippine-scripts-228-sundanese-supplement",
+                            "name": "Sundanese Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1CC0.pdf",
+                            "title": "1CC0-1CCF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-229-tagalog",
+                    "name": "Tagalog",
+                    "className": "mb",
+                    "href": "PDF/U1700.pdf",
+                    "title": "1700-171F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-10-indonesian-and-philippine-scripts-230-tagbanwa",
+                    "name": "Tagbanwa",
+                    "className": "mb",
+                    "href": "PDF/U1760.pdf",
+                    "title": "1760-177F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "scripts-11-east-asian-scripts",
+            "name": "East Asian Scripts",
+            "entries": [
+                {
+                    "id": "scripts-11-east-asian-scripts-231-bopomofo",
+                    "name": "Bopomofo",
+                    "className": "mb",
+                    "href": "PDF/U3100.pdf",
+                    "title": "3100-312F",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-232-bopomofo-extended",
+                            "name": "Bopomofo Extended",
+                            "className": "sb",
+                            "href": "PDF/U31A0.pdf",
+                            "title": "31A0-31BF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-233-cjk-unified-ideographs-han",
+                    "name": "CJK Unified Ideographs (Han)",
+                    "className": "mb",
+                    "href": "PDF/U4E00.pdf",
+                    "title": "4E00-9FFF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-234-cjk-extension-a",
+                            "name": "CJK Extension A",
+                            "className": "sb",
+                            "href": "PDF/U3400.pdf",
+                            "title": "3400-4DBF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-235-cjk-extension-b",
+                            "name": "CJK Extension B",
+                            "className": "sb",
+                            "href": "PDF/U20000.pdf",
+                            "title": "20000-2A6DF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-236-cjk-extension-c",
+                            "name": "CJK Extension C",
+                            "className": "sb",
+                            "href": "PDF/U2A700.pdf",
+                            "title": "2A700-2B73F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-237-cjk-extension-d",
+                            "name": "CJK Extension D",
+                            "className": "sb",
+                            "href": "PDF/U2B740.pdf",
+                            "title": "2B740-2B81F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-238-cjk-extension-e",
+                            "name": "CJK Extension E",
+                            "className": "sb",
+                            "href": "PDF/U2B820.pdf",
+                            "title": "2B820-2CEAF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-239-cjk-extension-f",
+                            "name": "CJK Extension F",
+                            "className": "sb",
+                            "href": "PDF/U2CEB0.pdf",
+                            "title": "2CEB0–2EBEF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-240-cjk-extension-g",
+                            "name": "CJK Extension G",
+                            "className": "sb",
+                            "href": "PDF/U30000.pdf",
+                            "title": "30000–3134F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-241-cjk-extension-h",
+                            "name": "CJK Extension H",
+                            "className": "sb",
+                            "href": "PDF/U31350.pdf",
+                            "title": "31350–323AF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-242-cjk-extension-i",
+                            "name": "CJK Extension I",
+                            "className": "sb",
+                            "href": "PDF/U2EBF0.pdf",
+                            "title": "2EBF0–2EE5F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-243-cjk-extension-j",
+                            "name": "CJK Extension J",
+                            "className": "sb",
+                            "href": "PDF/U323B0.pdf",
+                            "title": "323B0–3347F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-244-full-radical-stroke-index",
+                            "name": "Full Radical-Stroke Index",
+                            "className": "sb",
+                            "href": "RSIndex.pdf",
+                            "title": null,
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-245-cjk-compatibility-ideographs",
+                    "name": "CJK Compatibility Ideographs",
+                    "className": "mb",
+                    "href": "PDF/UF900.pdf",
+                    "title": "F900-FAFF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-246-cjk-compatibility-ideographs-supplement",
+                            "name": "CJK Compatibility Ideographs Supplement",
+                            "className": "sb",
+                            "href": "PDF/U2F800.pdf",
+                            "title": "2F800-2FA1F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-247-cjk-radicals-kangxi-radicals",
+                    "name": "CJK Radicals / Kangxi Radicals",
+                    "className": "mb",
+                    "href": "PDF/U2F00.pdf",
+                    "title": "2F00-2FDF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-248-cjk-radicals-supplement",
+                            "name": "CJK Radicals Supplement",
+                            "className": "sb",
+                            "href": "PDF/U2E80.pdf",
+                            "title": "2E80-2EFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-249-cjk-strokes",
+                            "name": "CJK Strokes",
+                            "className": "sb",
+                            "href": "PDF/U31C0.pdf",
+                            "title": "31C0-31EF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-250-ideographic-description-characters",
+                            "name": "Ideographic Description Characters",
+                            "className": "sb",
+                            "href": "PDF/U2FF0.pdf",
+                            "title": "2FF0-2FFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-251-hangul-jamo",
+                    "name": "Hangul Jamo",
+                    "className": "mb",
+                    "href": "PDF/U1100.pdf",
+                    "title": "1100-11FF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-252-hangul-jamo-extended-a",
+                            "name": "Hangul Jamo Extended-A",
+                            "className": "sb",
+                            "href": "PDF/UA960.pdf",
+                            "title": "A960-A97F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-253-hangul-jamo-extended-b",
+                            "name": "Hangul Jamo Extended-B",
+                            "className": "sb",
+                            "href": "PDF/UD7B0.pdf",
+                            "title": "D7B0-D7FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-254-hangul-compatibility-jamo",
+                            "name": "Hangul Compatibility Jamo",
+                            "className": "sb",
+                            "href": "PDF/U3130.pdf",
+                            "title": "3130-318F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-255-halfwidth-jamo",
+                            "name": "Halfwidth Jamo",
+                            "className": "pb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FFA0-FFDC",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-256-hangul-syllables",
+                    "name": "Hangul Syllables",
+                    "className": "mb",
+                    "href": "PDF/UAC00.pdf",
+                    "title": "AC00-D7AF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-257-hiragana",
+                    "name": "Hiragana",
+                    "className": "mb",
+                    "href": "PDF/U3040.pdf",
+                    "title": "3040-309F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-258-jurchen",
+                    "name": "Jurchen",
+                    "className": "mb",
+                    "href": "PDF/U18E00.pdf",
+                    "title": "18E00-1919F",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-259-jurchen-radicals",
+                            "name": "Jurchen Radicals",
+                            "className": "sb",
+                            "href": "PDF/U191A0.pdf",
+                            "title": "191A0-191DF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-260-kana-extended-a",
+                    "name": "Kana Extended-A",
+                    "className": "mb",
+                    "href": "PDF/U1B100.pdf",
+                    "title": "1B100–1B12F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-261-kana-extended-b",
+                    "name": "Kana Extended-B",
+                    "className": "mb",
+                    "href": "PDF/U1AFF0.pdf",
+                    "title": "1AFF0–1AFFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-262-kana-supplement",
+                    "name": "Kana Supplement",
+                    "className": "mb",
+                    "href": "PDF/U1B000.pdf",
+                    "title": "1B000-1B0FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-263-small-kana-extension",
+                    "name": "Small Kana Extension",
+                    "className": "mb",
+                    "href": "PDF/U1B130.pdf",
+                    "title": "1B130-1B16F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-264-kanbun",
+                    "name": "Kanbun",
+                    "className": "mb",
+                    "href": "PDF/U3190.pdf",
+                    "title": "3190-319F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-265-katakana",
+                    "name": "Katakana",
+                    "className": "mb",
+                    "href": "PDF/U30A0.pdf",
+                    "title": "30A0-30FF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-266-katakana-phonetic-extensions",
+                            "name": "Katakana Phonetic Extensions",
+                            "className": "sb",
+                            "href": "PDF/U31F0.pdf",
+                            "title": "31F0-31FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-267-halfwidth-katakana",
+                            "name": "Halfwidth Katakana",
+                            "className": "pb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FF65-FF9F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-268-khitan-small-script",
+                    "name": "Khitan Small Script",
+                    "className": "mb",
+                    "href": "PDF/U18B00.pdf",
+                    "title": "18B00–18CFF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-269-lisu",
+                    "name": "Lisu",
+                    "className": "mb",
+                    "href": "PDF/UA4D0.pdf",
+                    "title": "A4D0-A4FF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-270-lisu-supplement",
+                            "name": "Lisu Supplement",
+                            "className": "sb",
+                            "href": "PDF/U11FB0.pdf",
+                            "title": "11FB0–11FBF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-271-miao",
+                    "name": "Miao",
+                    "className": "mb",
+                    "href": "PDF/U16F00.pdf",
+                    "title": "16F00-16F9F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-272-nushu",
+                    "name": "Nushu",
+                    "className": "mb",
+                    "href": "PDF/U1B170.pdf",
+                    "title": "1B170–1B2FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-273-small-seal",
+                    "name": "Small Seal",
+                    "className": "mb",
+                    "href": "PDF/U3D000.pdf",
+                    "title": "3D000-3FC3F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-274-tangut",
+                    "name": "Tangut",
+                    "className": "mb",
+                    "href": "PDF/U17000.pdf",
+                    "title": "17000-187FF",
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-275-tangut-components",
+                            "name": "Tangut Components",
+                            "className": "sb",
+                            "href": "PDF/U18800.pdf",
+                            "title": "18800-18AFF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-276-tangut-supplement",
+                            "name": "Tangut Supplement",
+                            "className": "sb",
+                            "href": "PDF/U18D00.pdf",
+                            "title": "18D00–18D7F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-277-tangut-components-supplement",
+                            "name": "Tangut Components Supplement",
+                            "className": "sb",
+                            "href": "PDF/U18D80.pdf",
+                            "title": "18D80–18DFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-11-east-asian-scripts-278-yi",
+                    "name": "Yi",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "scripts-11-east-asian-scripts-279-yi-syllables",
+                            "name": "Yi Syllables",
+                            "className": "sb",
+                            "href": "PDF/UA000.pdf",
+                            "title": "A000-A48F",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-11-east-asian-scripts-280-yi-radicals",
+                            "name": "Yi Radicals",
+                            "className": "sb",
+                            "href": "PDF/UA490.pdf",
+                            "title": "A490-A4CF",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "scripts-12-american-scripts",
+            "name": "American Scripts",
+            "entries": [
+                {
+                    "id": "scripts-12-american-scripts-281-cherokee",
+                    "name": "Cherokee",
+                    "className": "mb",
+                    "href": "PDF/U13A0.pdf",
+                    "title": "13A0-13FF",
+                    "children": [
+                        {
+                            "id": "scripts-12-american-scripts-282-cherokee-supplement",
+                            "name": "Cherokee Supplement",
+                            "className": "sb",
+                            "href": "PDF/UAB70.pdf",
+                            "title": "AB70-ABBF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "scripts-12-american-scripts-283-deseret",
+                    "name": "Deseret",
+                    "className": "mb",
+                    "href": "PDF/U10400.pdf",
+                    "title": "10400-1044F",
+                    "children": []
+                },
+                {
+                    "id": "scripts-12-american-scripts-284-osage",
+                    "name": "Osage",
+                    "className": "mb",
+                    "href": "PDF/U104B0.pdf",
+                    "title": "104B0-104FF",
+                    "children": []
+                },
+                {
+                    "id": "scripts-12-american-scripts-285-unified-canadian-aboriginal-syllabics",
+                    "name": "Unified Canadian Aboriginal Syllabics",
+                    "className": "mb",
+                    "href": "PDF/U1400.pdf",
+                    "title": "1400-167F",
+                    "children": [
+                        {
+                            "id": "scripts-12-american-scripts-286-ucas-extended",
+                            "name": "UCAS Extended",
+                            "className": "sb",
+                            "href": "PDF/U18B0.pdf",
+                            "title": "18B0-18FF",
+                            "children": []
+                        },
+                        {
+                            "id": "scripts-12-american-scripts-287-ucas-extended-a",
+                            "name": "UCAS Extended-A",
+                            "className": "sb",
+                            "href": "PDF/U11AB0.pdf",
+                            "title": "11AB0–11ABF",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "symbols": [
+        {
+            "id": "symbols-01-notational-systems",
+            "name": "Notational Systems",
+            "entries": [
+                {
+                    "id": "symbols-01-notational-systems-001-braille-patterns",
+                    "name": "Braille Patterns",
+                    "className": "mb",
+                    "href": "PDF/U2800.pdf",
+                    "title": "2800-28FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-01-notational-systems-002-musical-symbols",
+                    "name": "Musical Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1D100.pdf",
+                    "title": "1D100-1D1FF",
+                    "children": [
+                        {
+                            "id": "symbols-01-notational-systems-003-musical-symbols-supplement",
+                            "name": "Musical Symbols Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1D250.pdf",
+                            "title": "1D250-1D28F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-01-notational-systems-004-ancient-greek-musical-notation",
+                            "name": "Ancient Greek Musical Notation",
+                            "className": "sb",
+                            "href": "PDF/U1D200.pdf",
+                            "title": "1D200-1D24F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-01-notational-systems-005-byzantine-musical-symbols",
+                            "name": "Byzantine Musical Symbols",
+                            "className": "sb",
+                            "href": "PDF/U1D000.pdf",
+                            "title": "1D000-1D0FF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-01-notational-systems-006-znamenny-musical-notation",
+                            "name": "Znamenny Musical Notation",
+                            "className": "sb",
+                            "href": "PDF/U1CF00.pdf",
+                            "title": "1CF00–1CFCF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-01-notational-systems-007-duployan",
+                    "name": "Duployan",
+                    "className": "mb",
+                    "href": "PDF/U1BC00.pdf",
+                    "title": "1BC00-1BC9F",
+                    "children": [
+                        {
+                            "id": "symbols-01-notational-systems-008-shorthand-format-controls",
+                            "name": "Shorthand Format Controls",
+                            "className": "sb",
+                            "href": "PDF/U1BCA0.pdf",
+                            "title": "1BCA0-1BCAF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-01-notational-systems-009-sutton-signwriting",
+                    "name": "Sutton SignWriting",
+                    "className": "mb",
+                    "href": "PDF/U1D800.pdf",
+                    "title": "1D800-1DAAF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-02-punctuation",
+            "name": "Punctuation",
+            "entries": [
+                {
+                    "id": "symbols-02-punctuation-010-general-punctuation",
+                    "name": "General Punctuation",
+                    "className": "mb",
+                    "href": "PDF/U2000.pdf",
+                    "title": "2000-206F",
+                    "children": [
+                        {
+                            "id": "symbols-02-punctuation-011-ascii-punctuation",
+                            "name": "ASCII Punctuation",
+                            "className": "pb",
+                            "href": "PDF/U0000.pdf",
+                            "title": "0021-007F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-02-punctuation-012-latin-1-punctuation",
+                            "name": "Latin-1 Punctuation",
+                            "className": "pb",
+                            "href": "PDF/U0080.pdf",
+                            "title": "00A1-00BF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-02-punctuation-013-supplemental-punctuation",
+                            "name": "Supplemental Punctuation",
+                            "className": "sb",
+                            "href": "PDF/U2E00.pdf",
+                            "title": "2E00-2E7F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-02-punctuation-014-cjk-symbols-and-punctuation",
+                    "name": "CJK Symbols and Punctuation",
+                    "className": "mb",
+                    "href": "PDF/U3000.pdf",
+                    "title": "3000-303F",
+                    "children": [
+                        {
+                            "id": "symbols-02-punctuation-015-ideographic-symbols-and-punctuation",
+                            "name": "Ideographic Symbols and Punctuation",
+                            "className": "sb",
+                            "href": "PDF/U16FE0.pdf",
+                            "title": "16FE0-16FFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-02-punctuation-016-cjk-compatibility-forms",
+                    "name": "CJK Compatibility Forms",
+                    "className": "mb",
+                    "href": "PDF/UFE30.pdf",
+                    "title": "FE30-FE4F",
+                    "children": [
+                        {
+                            "id": "symbols-02-punctuation-017-halfwidth-and-fullwidth-forms",
+                            "name": "Halfwidth and Fullwidth Forms",
+                            "className": "sb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FF00-FFEF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-02-punctuation-018-small-form-variants",
+                            "name": "Small Form Variants",
+                            "className": "sb",
+                            "href": "PDF/UFE50.pdf",
+                            "title": "FE50-FE6F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-02-punctuation-019-vertical-forms",
+                            "name": "Vertical Forms",
+                            "className": "sb",
+                            "href": "PDF/UFE10.pdf",
+                            "title": "FE10-FE1F",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "symbols-03-alphanumeric-symbols",
+            "name": "Alphanumeric Symbols",
+            "entries": [
+                {
+                    "id": "symbols-03-alphanumeric-symbols-020-letterlike-symbols",
+                    "name": "Letterlike Symbols",
+                    "className": "mb",
+                    "href": "PDF/U2100.pdf",
+                    "title": "2100-214F",
+                    "children": [
+                        {
+                            "id": "symbols-03-alphanumeric-symbols-021-roman-symbols",
+                            "name": "Roman Symbols",
+                            "className": "pb",
+                            "href": "PDF/U10190.pdf",
+                            "title": "10190-101CF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-03-alphanumeric-symbols-022-mathematical-alphanumeric-symbols",
+                    "name": "Mathematical Alphanumeric Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1D400.pdf",
+                    "title": "1D400-1D7FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-03-alphanumeric-symbols-023-arabic-mathematical-alphabetic-symbols",
+                    "name": "Arabic Mathematical Alphabetic Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1EE00.pdf",
+                    "title": "1EE00-1EEFF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-03-alphanumeric-symbols-024-enclosed-alphanumerics",
+                    "name": "Enclosed Alphanumerics",
+                    "className": "mb",
+                    "href": "PDF/U2460.pdf",
+                    "title": "2460-24FF",
+                    "children": [
+                        {
+                            "id": "symbols-03-alphanumeric-symbols-025-enclosed-alphanumeric-supplement",
+                            "name": "Enclosed Alphanumeric Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1F100.pdf",
+                            "title": "1F100-1F1FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-03-alphanumeric-symbols-026-enclosed-cjk-letters-and-months",
+                    "name": "Enclosed CJK Letters and Months",
+                    "className": "mb",
+                    "href": "PDF/U3200.pdf",
+                    "title": "3200-32FF",
+                    "children": [
+                        {
+                            "id": "symbols-03-alphanumeric-symbols-027-enclosed-ideographic-supplement",
+                            "name": "Enclosed Ideographic Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1F200.pdf",
+                            "title": "1F200-1F2FF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-03-alphanumeric-symbols-028-cjk-compatibility",
+                    "name": "CJK Compatibility",
+                    "className": "mb",
+                    "href": "PDF/U3300.pdf",
+                    "title": "3300-33FF",
+                    "children": [
+                        {
+                            "id": "symbols-03-alphanumeric-symbols-029-additional-squared-symbols",
+                            "name": "Additional Squared Symbols",
+                            "className": "pb",
+                            "href": "PDF/U2100.pdf",
+                            "title": "2100-214F",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "symbols-04-technical-symbols",
+            "name": "Technical Symbols",
+            "entries": [
+                {
+                    "id": "symbols-04-technical-symbols-030-apl-symbols",
+                    "name": "APL symbols",
+                    "className": "pb",
+                    "href": "PDF/U2300.pdf",
+                    "title": "2336-237A",
+                    "children": []
+                },
+                {
+                    "id": "symbols-04-technical-symbols-031-control-pictures",
+                    "name": "Control Pictures",
+                    "className": "sb",
+                    "href": "PDF/U2400.pdf",
+                    "title": "2400-243F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-04-technical-symbols-032-miscellaneous-technical",
+                    "name": "Miscellaneous Technical",
+                    "className": "sb",
+                    "href": "PDF/U2300.pdf",
+                    "title": "2300-23FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-04-technical-symbols-033-optical-character-recognition-ocr",
+                    "name": "Optical Character Recognition (OCR)",
+                    "className": "sb",
+                    "href": "PDF/U2440.pdf",
+                    "title": "2440-245F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-05-numbers-and-digits",
+            "name": "Numbers & Digits",
+            "entries": [
+                {
+                    "id": "symbols-05-numbers-and-digits-034-ascii-digits",
+                    "name": "ASCII Digits",
+                    "className": "mb",
+                    "href": "PDF/U0000.pdf",
+                    "title": "0030-0039",
+                    "children": [
+                        {
+                            "id": "symbols-05-numbers-and-digits-035-fullwidth-ascii-digits",
+                            "name": "Fullwidth ASCII Digits",
+                            "className": "pb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FF10-FF19",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-036-common-indic-number-forms",
+                    "name": "Common Indic Number Forms",
+                    "className": "mb",
+                    "href": "PDF/UA830.pdf",
+                    "title": "A830-A83F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-037-coptic-epact-numbers",
+                    "name": "Coptic Epact Numbers",
+                    "className": "mb",
+                    "href": "PDF/U102E0.pdf",
+                    "title": "102E0-102FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-038-counting-rod-numerals",
+                    "name": "Counting Rod Numerals",
+                    "className": "mb",
+                    "href": "PDF/U1D360.pdf",
+                    "title": "1D360-1D37F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-039-cuneiform-numbers-and-punctuation",
+                    "name": "Cuneiform Numbers and Punctuation",
+                    "className": "mb",
+                    "href": "PDF/U12400.pdf",
+                    "title": "12400-1247F",
+                    "children": [
+                        {
+                            "id": "symbols-05-numbers-and-digits-040-archaic-cuneiform-numbers",
+                            "name": "Archaic Cuneiform Numbers",
+                            "className": "sb",
+                            "href": "PDF/U12550.pdf",
+                            "title": "12550-1268F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-041-indic-siyaq-numbers",
+                    "name": "Indic Siyaq Numbers",
+                    "className": "mb",
+                    "href": "PDF/U1EC70.pdf",
+                    "title": "1EC70-1ECBF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-042-kaktovik-numerals",
+                    "name": "Kaktovik Numerals",
+                    "className": "mb",
+                    "href": "PDF/U1D2C0.pdf",
+                    "title": "1D2C0–1D2DF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-043-mayan-numerals",
+                    "name": "Mayan Numerals",
+                    "className": "mb",
+                    "href": "PDF/U1D2E0.pdf",
+                    "title": "1D2E0-1D2FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-044-number-forms",
+                    "name": "Number Forms",
+                    "className": "mb",
+                    "href": "PDF/U2150.pdf",
+                    "title": "2150-218F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-045-ottoman-siyaq-numbers",
+                    "name": "Ottoman Siyaq Numbers",
+                    "className": "mb",
+                    "href": "PDF/U1ED00.pdf",
+                    "title": "1ED00-1ED4F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-046-rumi-numeral-symbols",
+                    "name": "Rumi Numeral Symbols",
+                    "className": "mb",
+                    "href": "PDF/U10E60.pdf",
+                    "title": "10E60-10E7F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-047-sinhala-archaic-numbers",
+                    "name": "Sinhala Archaic Numbers",
+                    "className": "mb",
+                    "href": "PDF/U111E0.pdf",
+                    "title": "111E0-111FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-05-numbers-and-digits-048-super-and-subscripts",
+                    "name": "Super and Subscripts",
+                    "className": "mb",
+                    "href": "PDF/U2070.pdf",
+                    "title": "2070-209F",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-06-mathematical-symbols",
+            "name": "Mathematical Symbols",
+            "entries": [
+                {
+                    "id": "symbols-06-mathematical-symbols-049-arrows",
+                    "name": "Arrows",
+                    "className": "mb",
+                    "href": "PDF/U2190.pdf",
+                    "title": "2190-21FF",
+                    "children": [
+                        {
+                            "id": "symbols-06-mathematical-symbols-050-supplemental-arrows-a",
+                            "name": "Supplemental Arrows-A",
+                            "className": "sb",
+                            "href": "PDF/U27F0.pdf",
+                            "title": "27F0-27FF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-051-supplemental-arrows-b",
+                            "name": "Supplemental Arrows-B",
+                            "className": "sb",
+                            "href": "PDF/U2900.pdf",
+                            "title": "2900-297F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-052-supplemental-arrows-c",
+                            "name": "Supplemental Arrows-C",
+                            "className": "sb",
+                            "href": "PDF/U1F800.pdf",
+                            "title": "1F800-1F8FF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-053-additional-arrows",
+                            "name": "Additional Arrows",
+                            "className": "pb",
+                            "href": "PDF/U2B00.pdf",
+                            "title": "2B00-2BFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-054-miscellaneous-symbols-and-arrows",
+                            "name": "Miscellaneous Symbols and Arrows",
+                            "className": "sb",
+                            "href": "PDF/U2B00.pdf",
+                            "title": "2B00-2BFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-055-miscellaneous-symbols-and-arrows-extended",
+                            "name": "Miscellaneous Symbols and Arrows Extended",
+                            "className": "sb",
+                            "href": "PDF/U1DB00.pdf",
+                            "title": "1DB00-1DBFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-06-mathematical-symbols-056-mathematical-alphanumeric-symbols",
+                    "name": "Mathematical Alphanumeric Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1D400.pdf",
+                    "title": "1D400-1D7FF",
+                    "children": [
+                        {
+                            "id": "symbols-06-mathematical-symbols-057-arabic-mathematical-alphabetic-symbols",
+                            "name": "Arabic Mathematical Alphabetic Symbols",
+                            "className": "sb",
+                            "href": "PDF/U1EE00.pdf",
+                            "title": "1EE00-1EEFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-058-letterlike-symbols",
+                            "name": "Letterlike Symbols",
+                            "className": "sb",
+                            "href": "PDF/U2100.pdf",
+                            "title": "2100-214F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-06-mathematical-symbols-059-mathematical-operators",
+                    "name": "Mathematical Operators",
+                    "className": "mb",
+                    "href": "PDF/U2200.pdf",
+                    "title": "2200-22FF",
+                    "children": [
+                        {
+                            "id": "symbols-06-mathematical-symbols-060-basic-operators-plus-factorial",
+                            "name": "Basic operators: Plus, Factorial,",
+                            "className": "pb",
+                            "href": "PDF/U0000.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-061-division-multiplication",
+                            "name": "Division, Multiplication",
+                            "className": "pb",
+                            "href": "PDF/U0080.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-062-supplemental-mathematical-operators",
+                            "name": "Supplemental Mathematical Operators",
+                            "className": "sb",
+                            "href": "PDF/U2A00.pdf",
+                            "title": "2A00-2AFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-063-miscellaneous-mathematical-symbols-a",
+                            "name": "Miscellaneous Mathematical Symbols-A",
+                            "className": "sb",
+                            "href": "PDF/U27C0.pdf",
+                            "title": "27C0-27EF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-064-miscellaneous-mathematical-symbols-b",
+                            "name": "Miscellaneous Mathematical Symbols-B",
+                            "className": "sb",
+                            "href": "PDF/U2980.pdf",
+                            "title": "2980-29FF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-065-floors-and-ceilings",
+                            "name": "Floors and Ceilings",
+                            "className": "pb",
+                            "href": "PDF/U2300.pdf",
+                            "title": "2308-230B",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-066-invisible-operators",
+                            "name": "Invisible Operators",
+                            "className": "pb",
+                            "href": "PDF/U2000.pdf",
+                            "title": "2061-2064",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-06-mathematical-symbols-067-geometric-shapes",
+                    "name": "Geometric Shapes",
+                    "className": "mb",
+                    "href": "PDF/U25A0.pdf",
+                    "title": "25A0-25FF",
+                    "children": [
+                        {
+                            "id": "symbols-06-mathematical-symbols-068-additional-shapes",
+                            "name": "Additional Shapes",
+                            "className": "pb",
+                            "href": "PDF/U2B00.pdf",
+                            "title": "2B00-2BFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-069-box-drawing",
+                            "name": "Box Drawing",
+                            "className": "sb",
+                            "href": "PDF/U2500.pdf",
+                            "title": "2500-257F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-070-block-elements",
+                            "name": "Block Elements",
+                            "className": "sb",
+                            "href": "PDF/U2580.pdf",
+                            "title": "2580-259F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-06-mathematical-symbols-071-geometric-shapes-extended",
+                            "name": "Geometric Shapes Extended",
+                            "className": "sb",
+                            "href": "PDF/U1F780.pdf",
+                            "title": "1F780-1F7FF",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "symbols-07-emoji-and-pictographs",
+            "name": "Emoji & Pictographs",
+            "entries": [
+                {
+                    "id": "symbols-07-emoji-and-pictographs-072-dingbats",
+                    "name": "Dingbats",
+                    "className": "mb",
+                    "href": "PDF/U2700.pdf",
+                    "title": "2700-27BF",
+                    "children": [
+                        {
+                            "id": "symbols-07-emoji-and-pictographs-073-ornamental-dingbats",
+                            "name": "Ornamental Dingbats",
+                            "className": "sb",
+                            "href": "PDF/U1F650.pdf",
+                            "title": "1F650-1F67F",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-074-emoticons",
+                    "name": "Emoticons",
+                    "className": "mb",
+                    "href": "PDF/U1F600.pdf",
+                    "title": "1F600-1F64F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-075-miscellaneous-symbols",
+                    "name": "Miscellaneous Symbols",
+                    "className": "mb",
+                    "href": "PDF/U2600.pdf",
+                    "title": "2600-26FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-076-miscellaneous-symbols-and-pictographs",
+                    "name": "Miscellaneous Symbols And Pictographs",
+                    "className": "mb",
+                    "href": "PDF/U1F300.pdf",
+                    "title": "1F300-1F5FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-077-supplemental-symbols-and-pictographs",
+                    "name": "Supplemental Symbols and Pictographs",
+                    "className": "mb",
+                    "href": "PDF/U1F900.pdf",
+                    "title": "1F900-1F9FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-078-symbols-and-pictographs-extended-a",
+                    "name": "Symbols and Pictographs Extended-A",
+                    "className": "mb",
+                    "href": "PDF/U1FA70.pdf",
+                    "title": "1FA70-1FAFF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-07-emoji-and-pictographs-079-transport-and-map-symbols",
+                    "name": "Transport and Map Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1F680.pdf",
+                    "title": "1F680-1F6FF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-08-other-symbols",
+            "name": "Other Symbols",
+            "entries": [
+                {
+                    "id": "symbols-08-other-symbols-080-alchemical-symbols",
+                    "name": "Alchemical Symbols",
+                    "className": "mb",
+                    "href": "PDF/U1F700.pdf",
+                    "title": "1F700-1F77F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-08-other-symbols-081-ancient-symbols",
+                    "name": "Ancient Symbols",
+                    "className": "mb",
+                    "href": "PDF/U10190.pdf",
+                    "title": "10190-101CF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-08-other-symbols-082-currency-symbols",
+                    "name": "Currency Symbols",
+                    "className": "mb",
+                    "href": "PDF/U20A0.pdf",
+                    "title": "20A0-20CF",
+                    "children": [
+                        {
+                            "id": "symbols-08-other-symbols-083-dollar-sign",
+                            "name": "Dollar Sign",
+                            "className": "pb",
+                            "href": "PDF/U0000.pdf",
+                            "title": "0024",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-084-euro-sign",
+                            "name": "Euro Sign",
+                            "className": "pb",
+                            "href": "PDF/U20A0.pdf",
+                            "title": "20AC",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-085-yen-pound-and-cent",
+                            "name": "Yen, Pound and Cent",
+                            "className": "pb",
+                            "href": "PDF/U0080.pdf",
+                            "title": "00A2-00A5",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-086-fullwidth-currency-symbols",
+                            "name": "Fullwidth Currency Symbols",
+                            "className": "pb",
+                            "href": "PDF/UFF00.pdf",
+                            "title": "FF04",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-087-rial-sign",
+                            "name": "Rial Sign",
+                            "className": "pb",
+                            "href": "PDF/UFB50.pdf",
+                            "title": "FB50",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-08-other-symbols-088-game-symbols",
+                    "name": "Game Symbols",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "symbols-08-other-symbols-089-chess-checkers-draughts",
+                            "name": "Chess, Checkers/Draughts",
+                            "className": "pb",
+                            "href": "PDF/U2600.pdf",
+                            "title": "2654-265F, 26C0-26C3",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-090-chess-symbols",
+                            "name": "Chess Symbols",
+                            "className": "sb",
+                            "href": "PDF/U1FA00.pdf",
+                            "title": "1FA00-1FA6F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-091-domino-tiles",
+                            "name": "Domino Tiles",
+                            "className": "sb",
+                            "href": "PDF/U1F030.pdf",
+                            "title": "1F030-1F09F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-092-japanese-chess",
+                            "name": "Japanese Chess",
+                            "className": "pb",
+                            "href": "PDF/U2600.pdf",
+                            "title": "2616-2617",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-093-mahjong-tiles",
+                            "name": "Mahjong Tiles",
+                            "className": "sb",
+                            "href": "PDF/U1F000.pdf",
+                            "title": "1F000-1F02F",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-094-playing-cards",
+                            "name": "Playing Cards",
+                            "className": "sb",
+                            "href": "PDF/U1F0A0.pdf",
+                            "title": "1F0A0-1F0FF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-095-card-suits",
+                            "name": "Card suits",
+                            "className": "pb",
+                            "href": "PDF/U2600.pdf",
+                            "title": "2660-2667",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-08-other-symbols-096-miscellaneous-symbols-and-arrows",
+                    "name": "Miscellaneous Symbols and Arrows",
+                    "className": "mb",
+                    "href": "PDF/U2B00.pdf",
+                    "title": "2B00-2BFF",
+                    "children": [
+                        {
+                            "id": "symbols-08-other-symbols-097-miscellaneous-symbols-supplement",
+                            "name": "Miscellaneous Symbols Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1CEC0.pdf",
+                            "title": "1CEC0-1CEFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-098-miscellaneous-symbols-and-arrows-extended",
+                            "name": "Miscellaneous Symbols and Arrows Extended",
+                            "className": "sb",
+                            "href": "PDF/U1DB00.pdf",
+                            "title": "1DB00-1DBFF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-08-other-symbols-099-symbols-for-legacy-computing",
+                    "name": "Symbols for Legacy Computing",
+                    "className": "mb",
+                    "href": "PDF/U1FB00.pdf",
+                    "title": "1FB00–1FBFF",
+                    "children": [
+                        {
+                            "id": "symbols-08-other-symbols-100-symbols-for-legacy-computing-supplement",
+                            "name": "Symbols for Legacy Computing Supplement",
+                            "className": "sb",
+                            "href": "PDF/U1CC00.pdf",
+                            "title": "1CC00-1CEBF",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-08-other-symbols-101-yijing-symbols",
+                    "name": "Yijing Symbols",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "symbols-08-other-symbols-102-yijing-mono-di-and-trigrams",
+                            "name": "Yijing Mono-, Di- and Trigrams",
+                            "className": "pb",
+                            "href": "PDF/U2600.pdf",
+                            "title": "268A-268F, 2630-2637",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-103-yijing-hexagram-symbols",
+                            "name": "Yijing Hexagram Symbols",
+                            "className": "sb",
+                            "href": "PDF/U4DC0.pdf",
+                            "title": "4DC0-4DFF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-08-other-symbols-104-tai-xuan-jing-symbols",
+                            "name": "Tai Xuan Jing Symbols",
+                            "className": "sb",
+                            "href": "PDF/U1D300.pdf",
+                            "title": "1D300-1D35F",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "symbols-09-specials",
+            "name": "Specials",
+            "entries": [
+                {
+                    "id": "symbols-09-specials-105-c0",
+                    "name": "C0",
+                    "className": "pb",
+                    "href": "PDF/U0000.pdf",
+                    "title": "0000-001F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-106-c1",
+                    "name": "C1",
+                    "className": "pb",
+                    "href": "PDF/U0080.pdf",
+                    "title": "0080-009F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-107-layout-controls",
+                    "name": "Layout Controls",
+                    "className": "pb",
+                    "href": "PDF/U2000.pdf",
+                    "title": "2000-206F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-108-invisible-operators",
+                    "name": "Invisible Operators",
+                    "className": "pb",
+                    "href": "PDF/U2000.pdf",
+                    "title": "2061-2064",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-109-specials",
+                    "name": "Specials",
+                    "className": "mb",
+                    "href": "PDF/UFFF0.pdf",
+                    "title": "FFF0-FFFF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-110-tags",
+                    "name": "Tags",
+                    "className": "mb",
+                    "href": "PDF/UE0000.pdf",
+                    "title": "E0000-E007F",
+                    "children": []
+                },
+                {
+                    "id": "symbols-09-specials-111-variation-selectors",
+                    "name": "Variation Selectors",
+                    "className": "mb",
+                    "href": "PDF/UFE00.pdf",
+                    "title": "FE00-FE0F",
+                    "children": [
+                        {
+                            "id": "symbols-09-specials-112-variation-selectors-supplement",
+                            "name": "Variation Selectors Supplement",
+                            "className": "sb",
+                            "href": "PDF/UE0100.pdf",
+                            "title": "E0100-E01EF",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "symbols-10-private-use",
+            "name": "Private Use",
+            "entries": [
+                {
+                    "id": "symbols-10-private-use-113-private-use-area",
+                    "name": "Private Use Area",
+                    "className": "mb",
+                    "href": "PDF/UE000.pdf",
+                    "title": "E000-F8FF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-10-private-use-114-supplementary-private-use-area-a",
+                    "name": "Supplementary Private Use Area-A",
+                    "className": "mb",
+                    "href": "PDF/UF0000.pdf",
+                    "title": "F0000-FFFFD",
+                    "children": []
+                },
+                {
+                    "id": "symbols-10-private-use-115-supplementary-private-use-area-b",
+                    "name": "Supplementary Private Use Area-B",
+                    "className": "mb",
+                    "href": "PDF/U100000.pdf",
+                    "title": "100000-10FFFD",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-11-surrogates",
+            "name": "Surrogates",
+            "entries": [
+                {
+                    "id": "symbols-11-surrogates-116-high-surrogates",
+                    "name": "High Surrogates",
+                    "className": "mb",
+                    "href": "PDF/UD800.pdf",
+                    "title": "D800-DBFF",
+                    "children": []
+                },
+                {
+                    "id": "symbols-11-surrogates-117-low-surrogates",
+                    "name": "Low Surrogates",
+                    "className": "mb",
+                    "href": "PDF/UDC00.pdf",
+                    "title": "DC00-DFFF",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "id": "symbols-12-noncharacters-in-charts",
+            "name": "Noncharacters in Charts",
+            "entries": [
+                {
+                    "id": "symbols-12-noncharacters-in-charts-118-noncharacters-in-blocks",
+                    "name": "Noncharacters in blocks",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-119-range-in-arabic-presentation-forms-a",
+                            "name": "Range in Arabic Presentation Forms-A",
+                            "className": "pb",
+                            "href": "PDF/UFB50.pdf",
+                            "title": "FDD0-FDEF",
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-120-range-in-specials",
+                            "name": "Range in Specials",
+                            "className": "pb",
+                            "href": "PDF/UFFF0.pdf",
+                            "title": "FFFE-FFFF ",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "symbols-12-noncharacters-in-charts-121-noncharacters-at-end-of",
+                    "name": "Noncharacters at end of ...",
+                    "className": "mb",
+                    "href": null,
+                    "title": null,
+                    "children": [
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-122-bmp",
+                            "name": "BMP",
+                            "className": "pb",
+                            "href": "PDF/UFFF0.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-123-plane-1",
+                            "name": "Plane 1",
+                            "className": "pb",
+                            "href": "PDF/U1FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-124-plane-2",
+                            "name": "Plane 2",
+                            "className": "pb",
+                            "href": "PDF/U2FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-125-plane-3",
+                            "name": "Plane 3",
+                            "className": "pb",
+                            "href": "PDF/U3FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-126-plane-4",
+                            "name": "Plane 4",
+                            "className": "pb",
+                            "href": "PDF/U4FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-127-plane-5",
+                            "name": "Plane 5",
+                            "className": "pb",
+                            "href": "PDF/U5FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-128-plane-6",
+                            "name": "Plane 6",
+                            "className": "pb",
+                            "href": "PDF/U6FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-129-plane-7",
+                            "name": "Plane 7",
+                            "className": "pb",
+                            "href": "PDF/U7FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-130-plane-8",
+                            "name": "Plane 8",
+                            "className": "pb",
+                            "href": "PDF/U8FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-131-plane-9",
+                            "name": "Plane 9",
+                            "className": "pb",
+                            "href": "PDF/U9FF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-132-plane-10",
+                            "name": "Plane 10",
+                            "className": "pb",
+                            "href": "PDF/UAFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-133-plane-11",
+                            "name": "Plane 11",
+                            "className": "pb",
+                            "href": "PDF/UBFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-134-plane-12",
+                            "name": "Plane 12",
+                            "className": "pb",
+                            "href": "PDF/UCFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-135-plane-13",
+                            "name": "Plane 13",
+                            "className": "pb",
+                            "href": "PDF/UDFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-136-plane-14",
+                            "name": "Plane 14",
+                            "className": "pb",
+                            "href": "PDF/UEFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-137-plane-15",
+                            "name": "Plane 15",
+                            "className": "pb",
+                            "href": "PDF/UFFF80.pdf",
+                            "title": null,
+                            "children": []
+                        },
+                        {
+                            "id": "symbols-12-noncharacters-in-charts-138-plane-16",
+                            "name": "Plane 16",
+                            "className": "pb",
+                            "href": "PDF/U10FF80.pdf",
+                            "title": null,
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

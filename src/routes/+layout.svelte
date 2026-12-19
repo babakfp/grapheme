@@ -4,8 +4,10 @@
     import IconDarkDev from "#/assets/IconDarkDev.svg"
     import IconLight from "#/assets/IconLight.svg"
     import IconLightDev from "#/assets/IconLightDev.svg"
+    import ToastRegion from "#/components/ToastRegion.svelte"
+    import type { LayoutProps } from "./$types"
 
-    let { children } = $props()
+    let { children }: LayoutProps = $props()
 </script>
 
 <svelte:head>
@@ -22,3 +24,5 @@
 </svelte:head>
 
 {@render children()}
+
+<ToastRegion />
