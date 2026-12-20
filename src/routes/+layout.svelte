@@ -1,5 +1,6 @@
 <script lang="ts">
     import "#/app.css"
+    import "#/fonts.css"
     import IconDark from "#/assets/IconDark.svg"
     import IconDarkDev from "#/assets/IconDarkDev.svg"
     import IconLight from "#/assets/IconLight.svg"

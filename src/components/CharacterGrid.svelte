@@ -811,16 +811,19 @@
         return `${codePoint.toString(16).toUpperCase().padStart(4, "0")}`
     }
 
-    function displayCharacter(codePoint: number) {
-        if (
-            codePoint <= 0x20
-            || (codePoint >= 0x7f && codePoint <= 0x9f)
-            || (codePoint >= 0xd800 && codePoint <= 0xdfff)
-        ) {
-            return "·"
-        }
+    function unicodeFontClass(codePoint: number) {
+        const rangeStart = Math.floor(codePoint / 0x400) * 0x400
+        return `u${rangeStart.toString(16).padStart(4, "0")}`
+    }
 
-        return String.fromCodePoint(codePoint)
+    function displayCharacter(codePoint: number) {
+        if (codePoint >= 0xd800 && codePoint <= 0xdfff) return "·"
+
+        const isControl =
+            codePoint <= 0x1f || (codePoint >= 0x80 && codePoint <= 0x9f)
+        const displayCodePoint = isControl ? 0xe400 + codePoint : codePoint
+
+        return String.fromCodePoint(displayCodePoint)
     }
 </script>
 
@@ -942,6 +945,8 @@
                                         !matchesCategoryFilter(codePoint)}
                                     {@const symbol =
                                         displayCharacter(codePoint)}
+                                    {@const symbolFontClass =
+                                        unicodeFontClass(codePoint)}
                                     {@const characterName =
                                         characterNames?.get(codePoint)}
                                     {@const memberships =
@@ -1021,7 +1026,7 @@
                                         {/if}
                                         <span
                                             aria-hidden="true"
-                                            class="font-sans text-2xl leading-none sm:text-3xl"
+                                            class="font-sans text-2xl leading-none sm:text-3xl {symbolFontClass}"
                                         >
                                             {symbol}
                                         </span>
