@@ -124,14 +124,7 @@ export function parseCustomBlockState(serialized: string): CustomBlockState {
         return { ...block, color }
     })
 
-    const usedColors = new Set<CustomBlockColorToken>()
-    for (const storedColor of data.usedColors) {
-        if (!isCustomBlockColorToken(storedColor)) {
-            throw new Error("Saved custom color is invalid.")
-        }
-        usedColors.add(storedColor)
-    }
-    for (const block of blocks) usedColors.add(block.color)
+    const usedColors = new Set(blocks.map((block) => block.color))
 
     return { blocks, usedColors: [...usedColors] }
 }

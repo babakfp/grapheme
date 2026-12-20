@@ -22,6 +22,7 @@
     import { page } from "$app/state"
     import Button from "#/components/Button.svelte"
     import CharacterGrid from "#/components/CharacterGrid.svelte"
+    import CustomBlockColorPicker from "#/components/CustomBlockColorPicker.svelte"
     import CustomBlockSelectionMenu from "#/components/CustomBlockSelectionMenu.svelte"
     import CustomBlocksSidebar from "#/components/CustomBlocksSidebar.svelte"
     import SelectionToolbar from "#/components/SelectionToolbar.svelte"
@@ -30,10 +31,8 @@
     import UnicodeSidebar from "#/components/UnicodeSidebar.svelte"
     import {
         createCustomBlockCharacterGroup,
-        customBlockColors,
         customBlockColorTokens,
         customBlocksStorageKey,
-        getCustomBlockColorLabel,
         isCustomBlockColorToken,
         parseCustomBlockState,
         type CustomBlock,
@@ -134,7 +133,9 @@
     let nameMapLoading = $state(false)
     let nameMapPromise: Promise<Map<number, string>> | undefined
     let customBlocks = $state<CustomBlock[]>([])
-    let usedCustomBlockColors = new SvelteSet<CustomBlockColorToken>()
+    let usedCustomBlockColors = $derived(
+        new Set(customBlocks.map((block) => block.color)),
+    )
     let customBlockNameDraft = $state("")
     let customBlockColorDraft = $state<CustomBlockColorToken>(
         "var(--color-sky-500)",
@@ -690,13 +691,6 @@
         toaster.update(status.id, { title: message, type, duration: 2800 })
     }
 
-    function replaceUsedCustomBlockColors(
-        colors: Iterable<CustomBlockColorToken>,
-    ) {
-        usedCustomBlockColors.clear()
-        for (const color of colors) usedCustomBlockColors.add(color)
-    }
-
     function loadSavedCustomBlocks() {
         try {
             const serialized = window.localStorage.getItem(
@@ -705,7 +699,6 @@
             if (serialized) {
                 const saved = parseCustomBlockState(serialized)
                 customBlocks = saved.blocks
-                replaceUsedCustomBlockColors(saved.usedColors)
             }
         } catch (error) {
             showStatus(
@@ -717,15 +710,13 @@
         }
     }
 
-    function saveCustomBlockState(
-        nextBlocks: CustomBlock[],
-        nextUsedColors: Set<CustomBlockColorToken>,
-    ) {
+    function saveCustomBlockState(nextBlocks: CustomBlock[]) {
         if (!customBlocksReady) {
             showStatus("Custom blocks are still loading", "error")
             return false
         }
 
+        const nextUsedColors = new Set(nextBlocks.map((block) => block.color))
         try {
             window.localStorage.setItem(
                 customBlocksStorageKey,
@@ -744,7 +735,6 @@
         }
 
         customBlocks = nextBlocks
-        replaceUsedCustomBlockColors(nextUsedColors)
         return true
     }
 
@@ -818,9 +808,7 @@
             id: crypto.randomUUID(),
             ...result.output,
         }
-        const usedColors = new SvelteSet(usedCustomBlockColors)
-        usedColors.add(block.color)
-        if (!saveCustomBlockState([...customBlocks, block], usedColors)) return
+        if (!saveCustomBlockState([...customBlocks, block])) return
 
         customBlockEditorOpen = false
         exitSelectionMode()
@@ -843,7 +831,6 @@
             customBlocks.map((candidate) =>
                 candidate.id === id ? { ...candidate, name } : candidate,
             ),
-            new Set(usedCustomBlockColors),
         )
     }
 
@@ -855,14 +842,25 @@
             return
         }
 
-        const usedColors = new SvelteSet(usedCustomBlockColors)
-        usedColors.add(color)
         saveCustomBlockState(
             customBlocks.map((candidate) =>
                 candidate.id === id ? { ...candidate, color } : candidate,
             ),
-            usedColors,
         )
+    }
+
+    function moveCustomBlock(id: string, direction: "up" | "down") {
+        const index = customBlocks.findIndex((block) => block.id === id)
+        const nextIndex = index + (direction === "up" ? -1 : 1)
+        if (index < 0 || nextIndex < 0 || nextIndex >= customBlocks.length) {
+            return
+        }
+
+        const nextBlocks = [...customBlocks]
+        const [movingBlock] = nextBlocks.splice(index, 1)
+        if (!movingBlock) return
+        nextBlocks.splice(nextIndex, 0, movingBlock)
+        saveCustomBlockState(nextBlocks)
     }
 
     function deleteCustomBlock(id: string) {
@@ -871,7 +869,6 @@
         if (
             !saveCustomBlockState(
                 customBlocks.filter((candidate) => candidate.id !== id),
-                new Set(usedCustomBlockColors),
             )
         ) {
             return
@@ -910,7 +907,6 @@
                         { ...candidate, codePoints }
                     :   candidate,
                 ),
-                new Set(usedCustomBlockColors),
             )
         ) {
             return
@@ -943,7 +939,6 @@
                         { ...candidate, codePoints }
                     :   candidate,
                 ),
-                new Set(usedCustomBlockColors),
             )
         ) {
             return
@@ -1550,6 +1545,7 @@
                 setContextTarget(event, { kind: "custom-block", block })}
             onRenameBlock={renameCustomBlock}
             onChangeColor={changeCustomBlockColor}
+            onMoveBlock={moveCustomBlock}
             onDeleteBlock={deleteCustomBlock}
         />
     {/snippet}
@@ -2087,52 +2083,18 @@
                                                             <legend
                                                                 class="text-xs"
                                                             >
-                                                                Color · {getCustomBlockColorLabel(
-                                                                    customBlockColorDraft,
-                                                                )}
+                                                                Color
                                                             </legend>
-                                                            <div
-                                                                class="grid grid-cols-6 gap-2"
-                                                                role="group"
-                                                                aria-label="Choose an unused custom block color"
-                                                            >
-                                                                {#each customBlockColors as color (color.token)}
-                                                                    {@const colorAvailable =
-                                                                        color.token
-                                                                            === customBlockColorDraft
-                                                                        || !usedCustomBlockColors.has(
-                                                                            color.token,
-                                                                        )}
-                                                                    <button
-                                                                        type="button"
-                                                                        disabled={!colorAvailable}
-                                                                        class={[
-                                                                            "grid size-9 place-items-center border border-gray-600 bg-(--swatch-color) outline-none focus-visible:ring-2 focus-visible:ring-gray-50 disabled:cursor-not-allowed disabled:opacity-30",
-                                                                            {
-                                                                                "ring-2 ring-gray-50":
-                                                                                    color.token
-                                                                                    === customBlockColorDraft,
-                                                                            },
-                                                                        ]}
-                                                                        style:--swatch-color={color.token}
-                                                                        aria-label={(
-                                                                            colorAvailable
-                                                                        ) ?
-                                                                            `Use ${color.label}`
-                                                                        :   `${color.label} already used`}
-                                                                        title={(
-                                                                            colorAvailable
-                                                                        ) ?
-                                                                            `Use ${color.label}`
-                                                                        :   `${color.label} already used`}
-                                                                        aria-pressed={color.token
-                                                                            === customBlockColorDraft}
-                                                                        onclick={() =>
-                                                                            (customBlockColorDraft =
-                                                                                color.token)}
-                                                                    ></button>
-                                                                {/each}
-                                                            </div>
+                                                            <CustomBlockColorPicker
+                                                                availableColors={availableCustomBlockColors}
+                                                                value={customBlockColorDraft}
+                                                                label="Choose a custom block color"
+                                                                onSelect={(
+                                                                    color: CustomBlockColorToken,
+                                                                ) =>
+                                                                    (customBlockColorDraft =
+                                                                        color)}
+                                                            />
                                                             <p
                                                                 class="text-xs text-gray-400"
                                                             >
@@ -2576,45 +2538,14 @@
                         />
                     </label>
                     <fieldset class="grid gap-2">
-                        <legend class="text-xs">
-                            Color · {getCustomBlockColorLabel(
-                                customBlockColorDraft,
-                            )}
-                        </legend>
-                        <div
-                            class="grid grid-cols-8 gap-2"
-                            role="group"
-                            aria-label="Choose an unused custom block color"
-                        >
-                            {#each customBlockColors as color (color.token)}
-                                {@const colorAvailable =
-                                    color.token === customBlockColorDraft
-                                    || !usedCustomBlockColors.has(color.token)}
-                                <button
-                                    type="button"
-                                    disabled={!colorAvailable}
-                                    class={[
-                                        "grid size-8 place-items-center border border-gray-600 bg-(--swatch-color) outline-none focus-visible:ring-2 focus-visible:ring-gray-50 disabled:cursor-not-allowed disabled:opacity-30",
-                                        {
-                                            "ring-2 ring-gray-50":
-                                                color.token
-                                                === customBlockColorDraft,
-                                        },
-                                    ]}
-                                    style:--swatch-color={color.token}
-                                    aria-label={colorAvailable ?
-                                        `Use ${color.label}`
-                                    :   `${color.label} already used`}
-                                    title={colorAvailable ?
-                                        color.label
-                                    :   `${color.label} already used`}
-                                    aria-pressed={color.token
-                                        === customBlockColorDraft}
-                                    onclick={() =>
-                                        (customBlockColorDraft = color.token)}
-                                ></button>
-                            {/each}
-                        </div>
+                        <legend class="text-xs">Color</legend>
+                        <CustomBlockColorPicker
+                            availableColors={availableCustomBlockColors}
+                            value={customBlockColorDraft}
+                            label="Choose a custom block color"
+                            onSelect={(color: CustomBlockColorToken) =>
+                                (customBlockColorDraft = color)}
+                        />
                         <p class="text-xs text-gray-400">
                             Each color can only be used once.
                         </p>
