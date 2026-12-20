@@ -1,7 +1,7 @@
 <script lang="ts">
     import IconTrashRegular from "phosphor-icons-svelte/IconTrashRegular.svelte"
     import {
-        customBlockColorTokens,
+        customBlockColors,
         type CustomBlock,
         type CustomBlockColorToken,
     } from "#/lib/custom-blocks.ts"
@@ -23,10 +23,6 @@
     } = $props()
 
     let openColorPickerId = $state<string>()
-
-    function colorLabel(color: CustomBlockColorToken) {
-        return color.replace("-", " ")
-    }
 </script>
 
 <section class="flex h-full min-h-0 flex-col">
@@ -58,7 +54,7 @@
                             >
                                 <span
                                     class="size-3 bg-(--block-color)"
-                                    style:--block-color={`var(--color-${block.color})`}
+                                    style:--block-color={block.color}
                                 ></span>
                             </button>
                             <input
@@ -95,10 +91,12 @@
                                 role="group"
                                 aria-label={`Colors for ${blockName}`}
                             >
-                                {#each customBlockColorTokens as color (color)}
+                                {#each customBlockColors as color (color.token)}
                                     {@const colorAvailable =
-                                        color === block.color
-                                        || availableColors.includes(color)}
+                                        color.token === block.color
+                                        || availableColors.includes(
+                                            color.token,
+                                        )}
                                     <button
                                         type="button"
                                         disabled={!colorAvailable}
@@ -106,19 +104,20 @@
                                             "grid size-8 place-items-center border border-gray-600 bg-(--swatch-color) outline-none focus-visible:ring-2 focus-visible:ring-gray-50 disabled:cursor-not-allowed disabled:opacity-30",
                                             {
                                                 "ring-2 ring-gray-50":
-                                                    color === block.color,
+                                                    color.token === block.color,
                                             },
                                         ]}
-                                        style:--swatch-color={`var(--color-${color})`}
+                                        style:--swatch-color={color.token}
                                         aria-label={colorAvailable ?
-                                            `Use ${colorLabel(color)}`
-                                        :   `${colorLabel(color)} already used`}
-                                        aria-pressed={color === block.color}
+                                            `Use ${color.label}`
+                                        :   `${color.label} already used`}
+                                        aria-pressed={color.token
+                                            === block.color}
                                         title={colorAvailable ?
-                                            colorLabel(color)
-                                        :   `${colorLabel(color)} already used`}
+                                            color.label
+                                        :   `${color.label} already used`}
                                         onclick={() => {
-                                            onChangeColor(block.id, color)
+                                            onChangeColor(block.id, color.token)
                                             openColorPickerId = undefined
                                         }}
                                     ></button>

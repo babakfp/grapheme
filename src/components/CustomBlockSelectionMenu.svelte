@@ -58,7 +58,7 @@
                             >
                                 <span
                                     class="size-2.5 bg-(--block-color)"
-                                    style:--block-color={`var(--color-${block.color})`}
+                                    style:--block-color={block.color}
                                 ></span>
                                 {block.name || "Untitled custom block"}
                             </Button>
@@ -85,7 +85,7 @@
                                 >
                                     <span
                                         class="size-2.5 bg-(--block-color)"
-                                        style:--block-color={`var(--color-${block.color})`}
+                                        style:--block-color={block.color}
                                     ></span>
                                     {block.name || "Untitled custom block"}
                                 </Button>
@@ -140,7 +140,7 @@
                                     >
                                         <span
                                             class="size-2.5 bg-(--block-color)"
-                                            style:--block-color={`var(--color-${block.color})`}
+                                            style:--block-color={block.color}
                                         ></span>
                                         {block.name || "Untitled custom block"}
                                     </Menu.Item>
@@ -173,7 +173,7 @@
                                         >
                                             <span
                                                 class="size-2.5 bg-(--block-color)"
-                                                style:--block-color={`var(--color-${block.color})`}
+                                                style:--block-color={block.color}
                                             ></span>
                                             {block.name
                                                 || "Untitled custom block"}

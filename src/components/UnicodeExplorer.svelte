@@ -29,8 +29,10 @@
     import UnicodeSidebar from "#/components/UnicodeSidebar.svelte"
     import {
         createCustomBlockCharacterGroup,
+        customBlockColors,
         customBlockColorTokens,
         customBlocksStorageKey,
+        getCustomBlockColorLabel,
         isCustomBlockColorToken,
         parseCustomBlockState,
         type CustomBlock,
@@ -133,7 +135,9 @@
     let customBlocks = $state<CustomBlock[]>([])
     let usedCustomBlockColors = new SvelteSet<CustomBlockColorToken>()
     let customBlockNameDraft = $state("")
-    let customBlockColorDraft = $state<CustomBlockColorToken>("red-500")
+    let customBlockColorDraft = $state<CustomBlockColorToken>(
+        "var(--color-sky-500)",
+    )
     let customBlockDraftCodePoints = $state<number[]>([])
     let customBlocksReady = $state(false)
     let pendingUrl: SvelteURL | undefined
@@ -2059,9 +2063,8 @@
                                                             <legend
                                                                 class="text-xs"
                                                             >
-                                                                Color · {customBlockColorDraft.replace(
-                                                                    "-",
-                                                                    " ",
+                                                                Color · {getCustomBlockColorLabel(
+                                                                    customBlockColorDraft,
                                                                 )}
                                                             </legend>
                                                             <div
@@ -2069,12 +2072,12 @@
                                                                 role="group"
                                                                 aria-label="Choose an unused custom block color"
                                                             >
-                                                                {#each customBlockColorTokens as color (color)}
+                                                                {#each customBlockColors as color (color.token)}
                                                                     {@const colorAvailable =
-                                                                        color
+                                                                        color.token
                                                                             === customBlockColorDraft
                                                                         || !usedCustomBlockColors.has(
-                                                                            color,
+                                                                            color.token,
                                                                         )}
                                                                     <button
                                                                         type="button"
@@ -2083,26 +2086,26 @@
                                                                             "grid size-9 place-items-center border border-gray-600 bg-(--swatch-color) outline-none focus-visible:ring-2 focus-visible:ring-gray-50 disabled:cursor-not-allowed disabled:opacity-30",
                                                                             {
                                                                                 "ring-2 ring-gray-50":
-                                                                                    color
+                                                                                    color.token
                                                                                     === customBlockColorDraft,
                                                                             },
                                                                         ]}
-                                                                        style:--swatch-color={`var(--color-${color})`}
+                                                                        style:--swatch-color={color.token}
                                                                         aria-label={(
                                                                             colorAvailable
                                                                         ) ?
-                                                                            `Use ${color.replace("-", " ")}`
-                                                                        :   `${color.replace("-", " ")} already used`}
+                                                                            `Use ${color.label}`
+                                                                        :   `${color.label} already used`}
                                                                         title={(
                                                                             colorAvailable
                                                                         ) ?
-                                                                            `Use ${color.replace("-", " ")}`
-                                                                        :   `${color.replace("-", " ")} already used`}
-                                                                        aria-pressed={color
+                                                                            `Use ${color.label}`
+                                                                        :   `${color.label} already used`}
+                                                                        aria-pressed={color.token
                                                                             === customBlockColorDraft}
                                                                         onclick={() =>
                                                                             (customBlockColorDraft =
-                                                                                color)}
+                                                                                color.token)}
                                                                     ></button>
                                                                 {/each}
                                                             </div>
@@ -2165,7 +2168,7 @@
                                                             >
                                                                 <span
                                                                     class="size-2.5 bg-(--block-color)"
-                                                                    style:--block-color={`var(--color-${block.color})`}
+                                                                    style:--block-color={block.color}
                                                                 ></span>
                                                                 {block.name
                                                                     || "Untitled custom block"}
@@ -2549,17 +2552,19 @@
                     </label>
                     <fieldset class="grid gap-2">
                         <legend class="text-xs">
-                            Color · {customBlockColorDraft.replace("-", " ")}
+                            Color · {getCustomBlockColorLabel(
+                                customBlockColorDraft,
+                            )}
                         </legend>
                         <div
                             class="grid grid-cols-8 gap-2"
                             role="group"
                             aria-label="Choose an unused custom block color"
                         >
-                            {#each customBlockColorTokens as color (color)}
+                            {#each customBlockColors as color (color.token)}
                                 {@const colorAvailable =
-                                    color === customBlockColorDraft
-                                    || !usedCustomBlockColors.has(color)}
+                                    color.token === customBlockColorDraft
+                                    || !usedCustomBlockColors.has(color.token)}
                                 <button
                                     type="button"
                                     disabled={!colorAvailable}
@@ -2567,20 +2572,21 @@
                                         "grid size-8 place-items-center border border-gray-600 bg-(--swatch-color) outline-none focus-visible:ring-2 focus-visible:ring-gray-50 disabled:cursor-not-allowed disabled:opacity-30",
                                         {
                                             "ring-2 ring-gray-50":
-                                                color === customBlockColorDraft,
+                                                color.token
+                                                === customBlockColorDraft,
                                         },
                                     ]}
-                                    style:--swatch-color={`var(--color-${color})`}
+                                    style:--swatch-color={color.token}
                                     aria-label={colorAvailable ?
-                                        `Use ${color.replace("-", " ")}`
-                                    :   `${color.replace("-", " ")} already used`}
+                                        `Use ${color.label}`
+                                    :   `${color.label} already used`}
                                     title={colorAvailable ?
-                                        `Use ${color.replace("-", " ")}`
-                                    :   `${color.replace("-", " ")} already used`}
-                                    aria-pressed={color
+                                        color.label
+                                    :   `${color.label} already used`}
+                                    aria-pressed={color.token
                                         === customBlockColorDraft}
                                     onclick={() =>
-                                        (customBlockColorDraft = color)}
+                                        (customBlockColorDraft = color.token)}
                                 ></button>
                             {/each}
                         </div>

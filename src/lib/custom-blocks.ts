@@ -1,38 +1,35 @@
 import type { UnicodeCategoryRange } from "#/lib/unicode-types.ts"
 
-const customBlockColorHues = [
-    "red",
-    "orange",
-    "amber",
-    "yellow",
-    "lime",
-    "green",
-    "emerald",
-    "teal",
-    "cyan",
-    "sky",
-    "blue",
-    "indigo",
-    "violet",
-    "purple",
-    "fuchsia",
-    "pink",
-    "rose",
+export const customBlockColors = [
+    { token: "var(--color-red-500)", label: "Red" },
+    { token: "var(--color-orange-500)", label: "Orange" },
+    { token: "var(--color-amber-500)", label: "Amber" },
+    { token: "var(--color-yellow-500)", label: "Yellow" },
+    { token: "var(--color-lime-500)", label: "Lime" },
+    { token: "var(--color-green-500)", label: "Green" },
+    { token: "var(--color-emerald-500)", label: "Emerald" },
+    { token: "var(--color-teal-500)", label: "Teal" },
+    { token: "var(--color-cyan-500)", label: "Cyan" },
+    { token: "var(--color-sky-500)", label: "Sky" },
+    { token: "var(--color-blue-500)", label: "Blue" },
+    { token: "var(--color-indigo-500)", label: "Indigo" },
+    { token: "var(--color-violet-500)", label: "Violet" },
+    { token: "var(--color-purple-500)", label: "Purple" },
+    { token: "var(--color-fuchsia-500)", label: "Fuchsia" },
+    { token: "var(--color-pink-500)", label: "Pink" },
+    { token: "var(--color-rose-500)", label: "Rose" },
 ] as const
-const customBlockColorShades = ["500"] as const
-const legacyCustomBlockColorShades = ["300", "500", "700", "900"] as const
 
-type CustomBlockHue = (typeof customBlockColorHues)[number]
-type LegacyCustomBlockColorShade = (typeof legacyCustomBlockColorShades)[number]
+export type CustomBlockColorToken = (typeof customBlockColors)[number]["token"]
 
-export type CustomBlockColorToken =
-    `${(typeof customBlockColorHues)[number]}-${(typeof customBlockColorShades)[number]}`
+export const customBlockColorTokens: readonly CustomBlockColorToken[] =
+    customBlockColors.map(({ token }) => token)
 
-export const customBlockColorTokens = customBlockColorHues.flatMap((hue) =>
-    customBlockColorShades.map(
-        (shade): CustomBlockColorToken => `${hue}-${shade}`,
-    ),
-)
+export function getCustomBlockColorLabel(token: CustomBlockColorToken): string {
+    const color = customBlockColors.find((color) => color.token === token)
+    if (!color) throw new Error("Custom block color is missing from palette.")
+    return color.label
+}
 
 export type CustomBlock = {
     id: string
@@ -57,8 +54,6 @@ export type CustomBlockState = {
     usedColors: CustomBlockColorToken[]
 }
 
-type StoredCustomBlock = Omit<CustomBlock, "color"> & { color: string }
-
 export const customBlocksStorageKey = "grapheme.custom-blocks.v1"
 
 export function isCustomBlockColorToken(
@@ -74,37 +69,13 @@ function isRecord(value: unknown): value is Record<string, unknown> {
     return typeof value === "object" && value !== null && !Array.isArray(value)
 }
 
-function isCustomBlockHue(value: string): value is CustomBlockHue {
-    return (customBlockColorHues as readonly string[]).includes(value)
-}
-
-function isLegacyCustomBlockColorShade(
-    value: string,
-): value is LegacyCustomBlockColorShade {
-    return (legacyCustomBlockColorShades as readonly string[]).includes(value)
-}
-
-function normalizeStoredColorToken(
-    value: unknown,
-): CustomBlockColorToken | undefined {
-    if (typeof value !== "string") return
-    const separator = value.lastIndexOf("-")
-    const hue = value.slice(0, separator)
-    const shade = value.slice(separator + 1)
-    if (!isCustomBlockHue(hue) || !isLegacyCustomBlockColorShade(shade)) {
-        return
-    }
-
-    return `${hue}-500`
-}
-
-function isStoredCustomBlock(value: unknown): value is StoredCustomBlock {
+function isStoredCustomBlock(value: unknown): value is CustomBlock {
     return (
         isRecord(value)
         && typeof value.id === "string"
         && value.id.length > 0
         && typeof value.name === "string"
-        && normalizeStoredColorToken(value.color) !== undefined
+        && isCustomBlockColorToken(value.color)
         && Array.isArray(value.codePoints)
         && value.codePoints.every(
             (codePoint) =>
@@ -124,9 +95,7 @@ export function parseCustomBlockState(serialized: string): CustomBlockState {
         || !Array.isArray(data.blocks)
         || !data.blocks.every(isStoredCustomBlock)
         || !Array.isArray(data.usedColors)
-        || !data.usedColors.every(
-            (color) => normalizeStoredColorToken(color) !== undefined,
-        )
+        || !data.usedColors.every(isCustomBlockColorToken)
     ) {
         throw new Error("Saved custom blocks have an invalid format.")
     }
@@ -139,8 +108,7 @@ export function parseCustomBlockState(serialized: string): CustomBlockState {
 
     const assignedColors = new Set<CustomBlockColorToken>()
     const blocks = storedBlocks.map((block) => {
-        let color = normalizeStoredColorToken(block.color)
-        if (!color) throw new Error("Saved custom block has an invalid color.")
+        let color = block.color
         if (assignedColors.has(color)) {
             const replacement = customBlockColorTokens.find(
                 (token) => !assignedColors.has(token),
@@ -158,9 +126,10 @@ export function parseCustomBlockState(serialized: string): CustomBlockState {
 
     const usedColors = new Set<CustomBlockColorToken>()
     for (const storedColor of data.usedColors) {
-        const color = normalizeStoredColorToken(storedColor)
-        if (!color) throw new Error("Saved custom color is invalid.")
-        usedColors.add(color)
+        if (!isCustomBlockColorToken(storedColor)) {
+            throw new Error("Saved custom color is invalid.")
+        }
+        usedColors.add(storedColor)
     }
     for (const block of blocks) usedColors.add(block.color)
 

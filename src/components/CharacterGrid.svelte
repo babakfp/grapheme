@@ -3,10 +3,11 @@
     import { tick, untrack } from "svelte"
     import { SvelteMap, SvelteSet } from "svelte/reactivity"
     import { get } from "svelte/store"
-    import type {
-        CustomBlock,
-        CustomBlockCharacterGroup,
-        CustomBlockColorToken,
+    import {
+        getCustomBlockColorLabel,
+        type CustomBlock,
+        type CustomBlockCharacterGroup,
+        type CustomBlockColorToken,
     } from "#/lib/custom-blocks.ts"
     import {
         unicodeGeneralCategories,
@@ -854,7 +855,7 @@
                 },
             ]}
             style:--group-color={stickyGroup.kind === "custom" ?
-                `var(--color-${stickyGroup.color})`
+                stickyGroup.color
             :   undefined}
         >
             <div class="min-w-0">
@@ -906,7 +907,7 @@
                                 style:--group-color={(
                                     row.group.kind === "custom"
                                 ) ?
-                                    `var(--color-${row.group.color})`
+                                    row.group.color
                                 :   undefined}
                                 aria-hidden={row.group.id === stickyGroup?.id}
                             >
@@ -955,7 +956,7 @@
                                     {@const membershipLabel = memberships
                                         .map(
                                             (block) =>
-                                                `${block.name.trim() || "Untitled custom block"} (${block.color.replace("-", " ")})`,
+                                                `${block.name.trim() || "Untitled custom block"} (${getCustomBlockColorLabel(block.color)})`,
                                         )
                                         .join(", ")}
                                     {@const characterLabel =
@@ -1014,7 +1015,7 @@
                                             style:--rotating-border-colors={memberships
                                                 .map(
                                                     (b) =>
-                                                        `var(--color-background), var(--color-${b.color}), var(--color-background)`,
+                                                        `var(--color-background), ${b.color}, var(--color-background)`,
                                                 )
                                                 .join(",")}
                                         ></div>
