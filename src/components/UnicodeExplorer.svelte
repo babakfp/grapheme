@@ -16,6 +16,7 @@
         SvelteURL,
         SvelteURLSearchParams,
     } from "svelte/reactivity"
+    import * as v from "valibot"
     import { goto } from "$app/navigation"
     import { resolve } from "$app/paths"
     import { page } from "$app/state"
@@ -141,6 +142,36 @@
     let customBlockDraftCodePoints = $state<number[]>([])
     let customBlocksReady = $state(false)
     let pendingUrl: SvelteURL | undefined
+
+    const customBlockSubmissionSchema = v.object({
+        name: v.pipe(
+            v.string(),
+            v.trim(),
+            v.nonEmpty("Enter a name for the custom block."),
+            v.maxLength(64, "Block names must be 64 characters or fewer."),
+        ),
+        color: v.pipe(
+            v.custom<CustomBlockColorToken>(isCustomBlockColorToken),
+            v.check(
+                (color) => !usedCustomBlockColors.has(color),
+                "Choose an unused color and select at least one character.",
+            ),
+        ),
+        codePoints: v.pipe(
+            v.array(
+                v.pipe(
+                    v.number(),
+                    v.integer(),
+                    v.minValue(0),
+                    v.maxValue(0x10ffff),
+                ),
+            ),
+            v.minLength(
+                1,
+                "Choose an unused color and select at least one character.",
+            ),
+        ),
+    })
 
     const selectedCount = $derived(selectedCodePoints.size)
     const selectedCharacter = $derived.by(() => {
@@ -772,28 +803,20 @@
 
     function saveNewCustomBlock(event: SubmitEvent) {
         event.preventDefault()
-        const name = customBlockNameDraft.trim()
-        if (!name) {
-            showStatus("Enter a name for the custom block.", "error")
-            return
-        }
-        if (
-            customBlockDraftCodePoints.length === 0
-            || !isCustomBlockColorToken(customBlockColorDraft)
-            || usedCustomBlockColors.has(customBlockColorDraft)
-        ) {
-            showStatus(
-                "Choose an unused color and select at least one character.",
-                "error",
-            )
+        const formData = new FormData(event.currentTarget as HTMLFormElement)
+        const result = v.safeParse(customBlockSubmissionSchema, {
+            name: formData.get("name"),
+            color: customBlockColorDraft,
+            codePoints: customBlockDraftCodePoints,
+        })
+        if (!result.success) {
+            showStatus(result.issues[0].message, "error")
             return
         }
 
         const block: CustomBlock = {
             id: crypto.randomUUID(),
-            name,
-            color: customBlockColorDraft,
-            codePoints: customBlockDraftCodePoints,
+            ...result.output,
         }
         const usedColors = new SvelteSet(usedCustomBlockColors)
         usedColors.add(block.color)
@@ -2049,6 +2072,7 @@
                                                         >
                                                             Block name
                                                             <input
+                                                                name="name"
                                                                 bind:value={
                                                                     customBlockNameDraft
                                                                 }
@@ -2544,6 +2568,7 @@
                     <label class="grid gap-2 text-xs">
                         Block name
                         <input
+                            name="name"
                             bind:value={customBlockNameDraft}
                             maxlength="64"
                             required
