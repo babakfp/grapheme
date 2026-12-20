@@ -972,7 +972,7 @@
                                         class={[
                                             "group bg-background relative flex min-w-0 flex-col items-center justify-center gap-1 px-0.5 transition-colors select-none hover:bg-gray-900 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-gray-500",
                                             {
-                                                "outline -outline-offset-6 outline-gray-600 outline-dashed":
+                                                "outline -outline-offset-6 outline-gray-500 outline-dashed":
                                                     selectedCodePoints.has(
                                                         codePoint,
                                                     ),
@@ -1003,27 +1003,21 @@
                                                 codePoint,
                                             )}
                                     >
-                                        {#if memberships.length > 0}
-                                            <span
-                                                aria-hidden="true"
-                                                class="inset-x-center pointer-events-none absolute bottom-0 flex items-center gap-0.5"
-                                            >
-                                                {#each memberships.slice(0, 4) as block (block.id)}
-                                                    <span
-                                                        class="h-0.5 w-2 bg-(--membership-color)"
-                                                        style:--membership-color={`var(--color-${block.color})`}
-                                                    ></span>
-                                                {/each}
-                                                {#if memberships.length > 4}
-                                                    <span
-                                                        class="text-2xs leading-none text-gray-500"
-                                                    >
-                                                        +{memberships.length
-                                                            - 4}
-                                                    </span>
-                                                {/if}
-                                            </span>
-                                        {/if}
+                                        <div
+                                            class={[
+                                                "absolute inset-0.5",
+                                                {
+                                                    "rotating-border":
+                                                        memberships.length > 0,
+                                                },
+                                            ]}
+                                            style:--rotating-border-colors={memberships
+                                                .map(
+                                                    (b) =>
+                                                        `var(--color-background), var(--color-${b.color}), var(--color-background)`,
+                                                )
+                                                .join(",")}
+                                        ></div>
                                         <span
                                             aria-hidden="true"
                                             class="font-sans text-2xl leading-none sm:text-3xl {symbolFontClass}"
