@@ -3,7 +3,7 @@
         "dev": "vite dev",
         "build": "vite build -l=warn",
         "preview": "vite preview",
-        "lint": "pnpm fmt && eslint . && svelte-check",
+        "lint": "eslint . && svelte-check",
         "fmt": "prettier --log-level=warn -w .",
         "prepare": "svelte-kit sync",
         "predev": "svelte-kit sync",
