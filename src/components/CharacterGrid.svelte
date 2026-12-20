@@ -1006,17 +1006,17 @@
                                         {#if memberships.length > 0}
                                             <span
                                                 aria-hidden="true"
-                                                class="pointer-events-none absolute top-1 right-1 flex items-center gap-0.5"
+                                                class="inset-x-center pointer-events-none absolute bottom-0 flex items-center gap-0.5"
                                             >
                                                 {#each memberships.slice(0, 4) as block (block.id)}
                                                     <span
-                                                        class="size-1.5 bg-(--membership-color) ring-1 ring-gray-950"
+                                                        class="h-0.5 w-2 bg-(--membership-color)"
                                                         style:--membership-color={`var(--color-${block.color})`}
                                                     ></span>
                                                 {/each}
                                                 {#if memberships.length > 4}
                                                     <span
-                                                        class="text-2xs leading-none text-gray-300"
+                                                        class="text-2xs leading-none text-gray-500"
                                                     >
                                                         +{memberships.length
                                                             - 4}
