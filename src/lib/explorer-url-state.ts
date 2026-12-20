@@ -43,6 +43,8 @@ export const explorerUrlStateSchema = v.object({
     sidebar: v.fallback(v.picklist(sidebarModes), "blocks"),
     block: v.fallback(v.string(), ""),
     chart: v.fallback(v.string(), ""),
+    scriptChart: v.fallback(v.string(), ""),
+    symbolChart: v.fallback(v.string(), ""),
     blockSearch: v.fallback(v.string(), ""),
     scriptSearch: v.fallback(v.string(), ""),
     symbolSearch: v.fallback(v.string(), ""),
@@ -92,6 +94,20 @@ export function parseExplorerUrlState(
     if (!("selectedCodePoints" in input) && "selected" in input) {
         input.selectedCodePoints = input.selected
     }
+    if (
+        !("scriptChart" in input)
+        && input.sidebar === "scripts"
+        && input.chart
+    ) {
+        input.scriptChart = input.chart
+    }
+    if (
+        !("symbolChart" in input)
+        && input.sidebar === "symbols"
+        && input.chart
+    ) {
+        input.symbolChart = input.chart
+    }
 
     const result = v.safeParse(explorerUrlStateSchema, input)
     const parsed =
@@ -106,6 +122,20 @@ export function parseExplorerUrlState(
     const chart =
         chartGroups.find((candidate) => candidate.id === parsed.chart)
         ?? chartGroups[0]
+    const scriptChart =
+        options.scriptGroups.find(
+            (candidate) => candidate.id === parsed.scriptChart,
+        )?.id
+        ?? (parsed.sidebar === "scripts" ? chart?.id : undefined)
+        ?? options.scriptGroups[0]?.id
+        ?? ""
+    const symbolChart =
+        options.symbolGroups.find(
+            (candidate) => candidate.id === parsed.symbolChart,
+        )?.id
+        ?? (parsed.sidebar === "symbols" ? chart?.id : undefined)
+        ?? options.symbolGroups[0]?.id
+        ?? ""
     const scriptSection =
         params.has("scriptSection") && parsed.scriptSection === "" ?
             undefined
@@ -128,6 +158,8 @@ export function parseExplorerUrlState(
         ...parsed,
         block: block?.id ?? "",
         chart: chart?.id ?? "",
+        scriptChart,
+        symbolChart,
         scriptSection: scriptSection?.id ?? "",
         symbolSection: symbolSection?.id ?? "",
         plane,
@@ -140,6 +172,8 @@ export function serializeExplorerUrlState(
     const params: Record<string, string> = { sidebar: state.sidebar }
     if (state.block) params.block = state.block
     if (state.chart) params.chart = state.chart
+    if (state.scriptChart) params.scriptChart = state.scriptChart
+    if (state.symbolChart) params.symbolChart = state.symbolChart
     if (state.blockSearch) params.blockSearch = state.blockSearch
     if (state.scriptSearch) params.scriptSearch = state.scriptSearch
     if (state.symbolSearch) params.symbolSearch = state.symbolSearch

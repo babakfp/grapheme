@@ -1,6 +1,7 @@
 <script lang="ts">
     import type { AccordionValueChangeDetails } from "@ark-ui/svelte/accordion"
     import IconMagnifyingGlassRegular from "phosphor-icons-svelte/IconMagnifyingGlassRegular.svelte"
+    import { onMount } from "svelte"
     import {
         AccordionContent,
         AccordionItem,
@@ -26,6 +27,8 @@
         onQueryChange,
         openSection,
         onOpenSectionChange,
+        scrollTop,
+        onScrollTopChange,
     }: {
         sections: UnicodeChartSection[]
         activeChartId: string
@@ -40,7 +43,11 @@
         onQueryChange: (query: string) => void
         openSection: string | undefined
         onOpenSectionChange: (section: string | undefined) => void
+        scrollTop: number
+        onScrollTopChange: (scrollTop: number) => void
     } = $props()
+
+    let scrollContainer: HTMLDivElement
 
     const filteredSections = $derived.by(() => {
         const search = query.trim().toLowerCase()
@@ -107,6 +114,15 @@
             onOpenChart(entry.href)
         }
     }
+
+    function handleScroll(event: Event) {
+        if (!(event.currentTarget instanceof HTMLDivElement)) return
+        onScrollTopChange(event.currentTarget.scrollTop)
+    }
+
+    onMount(() => {
+        scrollContainer.scrollTop = scrollTop
+    })
 </script>
 
 {#snippet chartEntries(entries: UnicodeChartEntry[], isChild = false)}
@@ -198,7 +214,11 @@
         </label>
     </header>
 
-    <div class="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-16">
+    <div
+        bind:this={scrollContainer}
+        class="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-16"
+        onscroll={handleScroll}
+    >
         {#if filteredSections.length > 0}
             <AccordionRoot
                 collapsible

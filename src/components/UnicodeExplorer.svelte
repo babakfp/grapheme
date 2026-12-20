@@ -258,6 +258,8 @@
     let showHiddenPlanes = $derived(urlState.showHiddenPlanes)
     let selectedCategories = $derived(urlState.categories)
     let categoryDisplayMode = $derived(urlState.categoryDisplayMode)
+    let scriptSidebarScrollTop = $state(0)
+    let symbolSidebarScrollTop = $state(0)
     const sidebarSkeletonSectionCount = $derived.by(() =>
         activeSidebar === "blocks" ?
             panels.filter((panel) => showHiddenPlanes || panel.id < 4).length
@@ -330,10 +332,19 @@
         closeSidebar = true,
     ) {
         const mode = group.kind === "script" ? "scripts" : "symbols"
-        updateUrlState({
-            sidebar: mode,
-            chart: group.id,
-        })
+        if (mode === "scripts") {
+            updateUrlState({
+                sidebar: mode,
+                chart: group.id,
+                scriptChart: group.id,
+            })
+        } else {
+            updateUrlState({
+                sidebar: mode,
+                chart: group.id,
+                symbolChart: group.id,
+            })
+        }
 
         navigationRequest = {
             groupId: group.id,
@@ -389,12 +400,14 @@
             return
         }
 
-        const kind = mode === "scripts" ? "script" : "symbols"
         const sections = mode === "scripts" ? scriptSections : symbolSections
+        const chartId =
+            mode === "scripts" ? urlState.scriptChart : urlState.symbolChart
+        const groups =
+            mode === "scripts" ? scriptCharacterGroups : symbolCharacterGroups
         const group =
-            activeCharacterGroup?.kind === kind ?
-                activeCharacterGroup
-            :   firstChartGroup(sections)
+            groups.find((candidate) => candidate.id === chartId)
+            ?? firstChartGroup(sections)
 
         if (group) {
             selectCharacterGroup(group, false)
@@ -1513,6 +1526,9 @@
             openSection={scriptOpenSection}
             onOpenSectionChange={(section: string | undefined) =>
                 updateUrlState({ scriptSection: section ?? "" })}
+            scrollTop={scriptSidebarScrollTop}
+            onScrollTopChange={(scrollTop: number) =>
+                (scriptSidebarScrollTop = scrollTop)}
             searchLabel="Search scripts"
             onSelectChart={selectCharacterGroup}
             onContextMenuChart={setContextChartGroup}
@@ -1531,6 +1547,9 @@
             openSection={symbolOpenSection}
             onOpenSectionChange={(section: string | undefined) =>
                 updateUrlState({ symbolSection: section ?? "" })}
+            scrollTop={symbolSidebarScrollTop}
+            onScrollTopChange={(scrollTop: number) =>
+                (symbolSidebarScrollTop = scrollTop)}
             searchLabel="Search symbols and punctuation"
             onSelectChart={selectCharacterGroup}
             onContextMenuChart={setContextChartGroup}
