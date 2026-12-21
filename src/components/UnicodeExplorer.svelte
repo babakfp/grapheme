@@ -1776,7 +1776,7 @@
                     >
                         <div class="flex h-full flex-col overflow-hidden">
                             <div
-                                class="mx-auto flex min-h-0 w-full max-w-450 flex-1"
+                                class="mx-auto flex min-h-0 w-full max-w-384 2xl:border-x 2xl:border-gray-800 flex-1"
                             >
                                 <aside
                                     class="hidden min-h-0 w-84 shrink-0 overflow-hidden border-r border-gray-800 md:block"
