@@ -1,7 +1,5 @@
 engineStrict: true
 allowBuilds:
     "@parcel/watcher": true
-overrides:
-    "runed>@sveltejs/kit:peer": "^3.0.0"
 patchedDependencies:
     "@zag-js/svelte@1.49.2": patches/@zag-js__svelte@1.49.2.patch
