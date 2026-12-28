@@ -1,10 +1,11 @@
 {
     "scripts": {
         "dev": "vite dev",
+        "fmt": "prettier --log-level=warn -w .",
+        "lint": "eslint .",
+        "check": "svelte-check",
         "build": "vite build -l=warn",
         "preview": "vite preview",
-        "lint": "eslint . && svelte-check",
-        "fmt": "prettier --log-level=warn -w .",
         "prepare": "svelte-kit sync",
         "predev": "svelte-kit sync",
         "prebuild": "svelte-kit sync",
@@ -48,7 +49,7 @@
         "valibot": "^1.6.0",
         "vite": "^8.4.5"
     },
-    "packageManager": "pnpm@12.30.1",
+    "packageManager": "pnpm@12.31.0",
     "type": "module",
     "private": true
 }

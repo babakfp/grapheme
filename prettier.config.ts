@@ -6,7 +6,6 @@ import type { PluginOptions as TailwindCSS } from "prettier-plugin-tailwindcss"
 export default {
     semi: false,
     tabWidth: 4,
-    htmlWhitespaceSensitivity: "ignore",
     experimentalTernaries: true,
     experimentalOperatorPosition: "start",
     plugins: [

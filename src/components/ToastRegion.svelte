@@ -14,7 +14,7 @@
                     class={[
                         "inline-flex border border-l-2 border-gray-800 bg-gray-900 px-4 py-2 shadow-xl",
                         {
-                            "border-l-brand-400": toast().type !== "error",
+                            "border-l-accent-400": toast().type !== "error",
                             "border-l-red-500": toast().type === "error",
                         },
                     ]}
