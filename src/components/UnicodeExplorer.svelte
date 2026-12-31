@@ -1310,6 +1310,23 @@
         }
     }
 
+    async function copyContextUnicodeCode() {
+        if (contextTarget?.kind !== "character") return
+
+        const codePoints = [...contextActionCodePoints].sort((a, b) => a - b)
+        const codes = codePoints.map(formatCodePoint)
+        try {
+            await copyText(
+                codes.join(" "),
+                contextUsesSelection ?
+                    `${codes.length} Unicode codes copied`
+                :   `Unicode code ${codes[0]} copied`,
+            )
+        } finally {
+            closeMenus()
+        }
+    }
+
     function copyContextBlock() {
         if (contextTarget?.kind !== "block") return
         void copyBlock(contextTarget.block)
@@ -1776,7 +1793,7 @@
                     >
                         <div class="flex h-full flex-col overflow-hidden">
                             <div
-                                class="mx-auto flex min-h-0 w-full max-w-384 2xl:border-x 2xl:border-gray-800 flex-1"
+                                class="mx-auto flex min-h-0 w-full max-w-384 flex-1 2xl:border-x 2xl:border-gray-800"
                             >
                                 <aside
                                     class="hidden min-h-0 w-84 shrink-0 overflow-hidden border-r border-gray-800 md:block"
@@ -2244,6 +2261,16 @@
                                                     <Button
                                                         variant="outline"
                                                         class="justify-start"
+                                                        onclick={copyContextUnicodeCode}
+                                                    >
+                                                        <IconCopyRegular />
+                                                        {contextUsesSelection ?
+                                                            "Copy Unicode codes"
+                                                        :   `Copy Unicode code ${formatCodePoint(contextTarget.codePoint)}`}
+                                                    </Button>
+                                                    <Button
+                                                        variant="outline"
+                                                        class="justify-start"
                                                         onclick={copyContextTable}
                                                     >
                                                         <IconCopyRegular />
@@ -2403,6 +2430,16 @@
                         {contextUsesSelection ?
                             "Copy selected characters"
                         :   "Copy character"}
+                    </Menu.Item>
+                    <Menu.Item
+                        value="copy-unicode-code"
+                        onclick={copyContextUnicodeCode}
+                        class="flex cursor-default items-center gap-2 px-2 py-2 text-xs outline-none data-[highlighted]:bg-gray-800"
+                    >
+                        <IconCopyRegular />
+                        {contextUsesSelection ? "Copy Unicode codes" : (
+                            `Copy Unicode code ${formatCodePoint(contextTarget.codePoint)}`
+                        )}
                     </Menu.Item>
                     {#if contextActionCodePoints.length > 0}
                         <Menu.Item
